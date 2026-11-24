@@ -8,6 +8,7 @@ export interface Classes {
 }
 
 export interface OwnProps {
+  children?: React.ReactNode,
   className?: string,
   onMouseEnter?: React.MouseEventHandler<any>,
   onMouseLeave?: React.MouseEventHandler<any>,

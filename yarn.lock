@@ -2103,7 +2103,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@babel/runtime@npm:^7.0.0, @babel/runtime@npm:^7.0.0-beta.32, @babel/runtime@npm:^7.1.2, @babel/runtime@npm:^7.12.13, @babel/runtime@npm:^7.12.5, @babel/runtime@npm:^7.28.4, @babel/runtime@npm:^7.3.1, @babel/runtime@npm:^7.3.4, @babel/runtime@npm:^7.4.3, @babel/runtime@npm:^7.4.4, @babel/runtime@npm:^7.5.0, @babel/runtime@npm:^7.5.5, @babel/runtime@npm:^7.6.3, @babel/runtime@npm:^7.7.2, @babel/runtime@npm:^7.7.6, @babel/runtime@npm:^7.8.3, @babel/runtime@npm:^7.8.7, @babel/runtime@npm:^7.9.2, @babel/runtime@npm:^7.9.6":
+"@babel/runtime@npm:^7.0.0, @babel/runtime@npm:^7.0.0-beta.32, @babel/runtime@npm:^7.1.2, @babel/runtime@npm:^7.12.13, @babel/runtime@npm:^7.12.5, @babel/runtime@npm:^7.15.4, @babel/runtime@npm:^7.28.4, @babel/runtime@npm:^7.3.1, @babel/runtime@npm:^7.3.4, @babel/runtime@npm:^7.4.3, @babel/runtime@npm:^7.4.4, @babel/runtime@npm:^7.5.0, @babel/runtime@npm:^7.5.5, @babel/runtime@npm:^7.6.3, @babel/runtime@npm:^7.7.2, @babel/runtime@npm:^7.7.6, @babel/runtime@npm:^7.8.3, @babel/runtime@npm:^7.8.7, @babel/runtime@npm:^7.9.2, @babel/runtime@npm:^7.9.6":
   version: 7.29.15
   resolution: "@babel/runtime@npm:7.29.15"
   checksum: 10c0/dd0aeddff9aa61c64431229ef243a5c08d662708c27cc6d5a3e0d90062caa243d1a72fa494f30568e87de21b4d4667092ede858e4eebc63c9c457a02ae4a0274
@@ -2780,8 +2780,8 @@ __metadata:
     "@types/node": "npm:^18.19.55"
     "@types/prop-types": "npm:^15.7.2"
     "@types/ramda": "npm:^0.26.39"
-    "@types/react": "npm:^16.14.40"
-    "@types/react-dom": "npm:^16.9.18"
+    "@types/react": "npm:^18.3.32"
+    "@types/react-dom": "npm:^18.3.7"
     "@types/react-lottie": "npm:^1.2.3"
     "@types/react-redux": "npm:^7.1.25"
     "@types/react-router-dom": "npm:^5.1.3"
@@ -2816,12 +2816,12 @@ __metadata:
     mousetrap: "npm:^1.6.5"
     prop-types: "npm:^15.7.2"
     ramda: "npm:^0.26.1"
-    react: "npm:^16.14.0"
+    react: "npm:^18.3.1"
     react-apollo: "npm:^3.1.5"
-    react-dom: "npm:^16.14.0"
+    react-dom: "npm:^18.3.1"
     react-jss: "npm:^10.10.0"
     react-lottie: "npm:^1.2.3"
-    react-redux: "npm:^5.1.2"
+    react-redux: "npm:^7.2.9"
     react-router-dom: "npm:^5.1.2"
     react-transition-group: "npm:^4.3.0"
     react-virtualized: "npm:^9.22.5"
@@ -2902,8 +2902,8 @@ __metadata:
     "@swc/core": "npm:^1.16.1"
     "@swc/jest": "npm:^0.2.39"
     "@types/jest": "npm:^24.9.1"
-    "@types/react": "npm:^16.14.40"
-    "@types/react-dom": "npm:^16.9.18"
+    "@types/react": "npm:^18.3.32"
+    "@types/react-dom": "npm:^18.3.7"
     jest: "npm:^26.6.3"
     rimraf: "npm:^5.0.10"
     rxjs: "npm:^6.6.7"
@@ -2946,8 +2946,8 @@ __metadata:
     "@types/glob": "npm:^7.1.1"
     "@types/mousetrap": "npm:^1.6.0"
     "@types/ms": "npm:^0.7.30"
-    "@types/react": "npm:^16.14.40"
-    "@types/react-dom": "npm:^16.9.18"
+    "@types/react": "npm:^18.3.32"
+    "@types/react-dom": "npm:^18.3.7"
     "@types/react-jss": "npm:^8.6.3"
     "@types/react-select": "npm:^3.0.4"
     "@types/shortid": "npm:^0.0.29"
@@ -2971,9 +2971,9 @@ __metadata:
     mousetrap: "npm:^1.6.5"
     ms: "npm:^2.1.1"
     popper.js: "npm:^1.14.4"
-    react: "npm:^16.14.0"
+    react: "npm:^18.3.1"
     react-debounce-input: "npm:^3.2.0"
-    react-dom: "npm:^16.14.0"
+    react-dom: "npm:^18.3.1"
     react-hover-observer: "npm:^2.1.0"
     react-jss: "npm:^8.6.1"
     react-key-handler: "npm:1.0.1"
@@ -6993,12 +6993,12 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-dom@npm:^16.9.18":
-  version: 16.9.25
-  resolution: "@types/react-dom@npm:16.9.25"
+"@types/react-dom@npm:^18.3.7":
+  version: 18.3.7
+  resolution: "@types/react-dom@npm:18.3.7"
   peerDependencies:
-    "@types/react": ^16.0.0
-  checksum: 10c0/e36fc1227becf9415661dbd5e0d3af6c922d266a005629a64431610b7757863c981f19fe8e2877f6f1eb7d83d8bc06327b17d3952a0afdeb581815b482dc9da1
+    "@types/react": ^18.0.0
+  checksum: 10c0/8bd309e2c3d1604a28a736a24f96cbadf6c05d5288cfef8883b74f4054c961b6b3a5e997fd5686e492be903c8f3380dba5ec017eff3906b1256529cd2d39603e
   languageName: node
   linkType: hard
 
@@ -7023,7 +7023,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react-redux@npm:^7.1.25":
+"@types/react-redux@npm:^7.1.20, @types/react-redux@npm:^7.1.25":
   version: 7.1.35
   resolution: "@types/react-redux@npm:7.1.35"
   dependencies:
@@ -7113,14 +7113,13 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/react@npm:^16.14.40":
-  version: 16.14.70
-  resolution: "@types/react@npm:16.14.70"
+"@types/react@npm:^18.3.32":
+  version: 18.3.32
+  resolution: "@types/react@npm:18.3.32"
   dependencies:
     "@types/prop-types": "npm:*"
-    "@types/scheduler": "npm:^0.16"
     csstype: "npm:^3.2.2"
-  checksum: 10c0/045b4ec6b117d4cc50b569c8d3c084e98163b6273d7b09ffab28075c921279e1d272aafcfd32abe7d7b32c634ffab56de1c8dce9dba0bd6a566e4b8196cd5695
+  checksum: 10c0/4ac8a939934a6e342a3bf071347b1ed48d0bd05ec0d97824cb08a8a8a63a3a7bbf3198e0b4a1c797508e5e065bebdf70d4eecdb49367cc2b254cf25924e87858
   languageName: node
   linkType: hard
 
@@ -7179,13 +7178,6 @@ __metadata:
     "@types/glob": "npm:*"
     "@types/node": "npm:*"
   checksum: 10c0/f1b11100374be4a554fc9bf7c8bd33aef0dc0481007bc55b83451bb2dbe30626be82e3cf16612ba7e4c96ce3982d8bab07cd0e951b9c98d2518d981cf6f2e4b2
-  languageName: node
-  linkType: hard
-
-"@types/scheduler@npm:^0.16":
-  version: 0.16.8
-  resolution: "@types/scheduler@npm:0.16.8"
-  checksum: 10c0/f86de504945b8fc41b1f391f847444d542e2e4067cf7e5d9bfeb5d2d2393d3203b1161bc0ef3b1e104d828dabfb60baf06e8d2c27e27ff7e8258e6e618d8c4ec
   languageName: node
   linkType: hard
 
@@ -18188,7 +18180,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hoist-non-react-statics@npm:^3.1.0, hoist-non-react-statics@npm:^3.2.0, hoist-non-react-statics@npm:^3.3.0":
+"hoist-non-react-statics@npm:^3.1.0, hoist-non-react-statics@npm:^3.2.0, hoist-non-react-statics@npm:^3.3.0, hoist-non-react-statics@npm:^3.3.2":
   version: 3.3.2
   resolution: "hoist-non-react-statics@npm:3.3.2"
   dependencies:
@@ -26519,7 +26511,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-dom@npm:^16.14.0, react-dom@npm:^16.7.0, react-dom@npm:^16.8.3":
+"react-dom@npm:^16.7.0, react-dom@npm:^16.8.3":
   version: 16.14.0
   resolution: "react-dom@npm:16.14.0"
   dependencies:
@@ -26530,6 +26522,18 @@ __metadata:
   peerDependencies:
     react: ^16.14.0
   checksum: 10c0/ca146e780631672a2d57c8d77775d38f394a6cd67db30c6af7964d0b3574ef7edccb1de8d592e990b98f4f5f8d1c8460b0691f04e7a45799962a51dcbaaa1371
+  languageName: node
+  linkType: hard
+
+"react-dom@npm:^18.3.1":
+  version: 18.3.1
+  resolution: "react-dom@npm:18.3.1"
+  dependencies:
+    loose-envify: "npm:^1.1.0"
+    scheduler: "npm:^0.23.2"
+  peerDependencies:
+    react: ^18.3.1
+  checksum: 10c0/a752496c1941f958f2e8ac56239172296fcddce1365ce45222d04a1947e0cc5547df3e8447f855a81d6d39f008d7c32eab43db3712077f09e3f67c4874973e85
   languageName: node
   linkType: hard
 
@@ -26723,7 +26727,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-is@npm:17.0.2, react-is@npm:^17.0.1":
+"react-is@npm:17.0.2, react-is@npm:^17.0.1, react-is@npm:^17.0.2":
   version: 17.0.2
   resolution: "react-is@npm:17.0.2"
   checksum: 10c0/2bdb6b93fbb1820b024b496042cce405c57e2f85e777c9aabd55f9b26d145408f9f74f5934676ffdc46f3dcff656d78413a6e43968e7b3f92eea35b3052e9053
@@ -26901,6 +26905,27 @@ __metadata:
     react: ^0.14.0 || ^15.0.0-0 || ^16.0.0-0
     redux: ^2.0.0 || ^3.0.0 || ^4.0.0-0
   checksum: 10c0/3b8675ff45081181ccac1213a356fab3bfbf84e13639cc483f2e2dd8bb20ff2ec50fd47dfb46ed02b6df0f5fc23acafd5f9951c484cd98126db292341571557f
+  languageName: node
+  linkType: hard
+
+"react-redux@npm:^7.2.9":
+  version: 7.2.9
+  resolution: "react-redux@npm:7.2.9"
+  dependencies:
+    "@babel/runtime": "npm:^7.15.4"
+    "@types/react-redux": "npm:^7.1.20"
+    hoist-non-react-statics: "npm:^3.3.2"
+    loose-envify: "npm:^1.4.0"
+    prop-types: "npm:^15.7.2"
+    react-is: "npm:^17.0.2"
+  peerDependencies:
+    react: ^16.8.3 || ^17 || ^18
+  peerDependenciesMeta:
+    react-dom:
+      optional: true
+    react-native:
+      optional: true
+  checksum: 10c0/904fac7f493942585ed7ebbd693b4f6b5c09c292366b4550e887ba1a2e83a92c55f0ddc35161d4ba87e3fadb6c681a59003f58df6335e5d2ddd72b06a557851d
   languageName: node
   linkType: hard
 
@@ -27166,7 +27191,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react@npm:^16.14.0, react@npm:^16.7.0, react@npm:^16.8.3":
+"react@npm:^16.7.0, react@npm:^16.8.3":
   version: 16.14.0
   resolution: "react@npm:16.14.0"
   dependencies:
@@ -27174,6 +27199,15 @@ __metadata:
     object-assign: "npm:^4.1.1"
     prop-types: "npm:^15.6.2"
   checksum: 10c0/df8faae43e01387013900e8f8fb3c4ce9935b7edbcbaa77e12999c913eb958000a0a8750bf9a0886dae0ad768dd4a4ee983752d5bade8d840adbe0ce890a2438
+  languageName: node
+  linkType: hard
+
+"react@npm:^18.3.1":
+  version: 18.3.1
+  resolution: "react@npm:18.3.1"
+  dependencies:
+    loose-envify: "npm:^1.1.0"
+  checksum: 10c0/283e8c5efcf37802c9d1ce767f302dd569dd97a70d9bb8c7be79a789b9902451e0d16334b05d73299b20f048cbc3c7d288bbbde10b701fa194e2089c237dbea3
   languageName: node
   linkType: hard
 
@@ -28587,6 +28621,15 @@ __metadata:
   languageName: node
   linkType: hard
 
+"scheduler@npm:^0.23.2":
+  version: 0.23.2
+  resolution: "scheduler@npm:0.23.2"
+  dependencies:
+    loose-envify: "npm:^1.1.0"
+  checksum: 10c0/26383305e249651d4c58e6705d5f8425f153211aef95f15161c151f7b8de885f24751b377e4a0b3dd42cce09aad3f87a61dab7636859c0d89b7daf1a1e2a5c78
+  languageName: node
+  linkType: hard
+
 "schema-utils@npm:^1.0.0":
   version: 1.0.0
   resolution: "schema-utils@npm:1.0.0"
@@ -29858,8 +29901,8 @@ __metadata:
     "@types/pluralize": "npm:0.0.27"
     "@types/prop-types": "npm:^15.5.2"
     "@types/ramda": "npm:^0.26.8"
-    "@types/react": "npm:^16.14.40"
-    "@types/react-dom": "npm:^16.9.18"
+    "@types/react": "npm:^18.3.32"
+    "@types/react-dom": "npm:^18.3.7"
     "@types/react-lottie": "npm:^1.2.3"
     "@types/react-redux": "npm:^7.1.25"
     "@types/react-transition-group": "npm:^4.2.2"
@@ -30006,14 +30049,14 @@ __metadata:
     ramda-adjunct: "npm:^2.17.0"
     raw-loader: "npm:^4.0.2 "
     re-reselect: "npm:^0.6.0"
-    react: "npm:^16.14.0"
+    react: "npm:^18.3.1"
     react-addons-perf: "npm:^15.4.2"
     react-apollo: "https://registry.npmjs.org/@magne4000/react-apollo/-/react-apollo-2.5.6.tgz"
     react-apollo-hooks: "npm:^0.4.5"
     react-click-outside: "github:tj/react-click-outside"
     react-dnd: "npm:^7.4.5"
     react-dnd-html5-backend: "npm:^5.0.1"
-    react-dom: "npm:^16.14.0"
+    react-dom: "npm:^18.3.1"
     react-hover-observer: "npm:^2.1.0"
     react-image: "npm:^1.3.1"
     react-immutable-proptypes: "npm:^2.1.0"

@@ -11,6 +11,7 @@ export interface Classes {
 }
 
 export interface Props {
+  children?: React.ReactNode,
   classes?: Classes,
   themeGradient?: string,
   applicationIcon: string,

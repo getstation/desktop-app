@@ -3,6 +3,7 @@ import injectSheet, { WithSheet } from 'react-jss';
 import { IgnoreJSSNested } from '../../types';
 
 interface OwnProps {
+  children?: React.ReactNode;
   step: number,
   alignItems?: 'start' | 'end',
 }

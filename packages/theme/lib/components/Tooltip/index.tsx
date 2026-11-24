@@ -7,6 +7,7 @@ import { Manager, Popper, Reference } from 'react-popper';
 import classNames = require('classnames');
 
 interface OwnProps {
+  children?: React.ReactNode;
   className?: string;
   tooltip?: string;
   placement?: PopperJS.Placement;

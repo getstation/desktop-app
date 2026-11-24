@@ -15,7 +15,7 @@ export interface IComponentWithPopoverChildrenProps {
 }
 
 export interface OwnProps {
-  children: React.SFC<IComponentWithPopoverChildrenProps> | React.ReactNode,
+  children: React.FunctionComponent<IComponentWithPopoverChildrenProps> | React.ReactNode,
   modifiers?: PopperJS.Modifiers,
   placement?: PopperJS.Placement,
   overlay?: boolean,

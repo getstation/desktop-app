@@ -6,6 +6,7 @@ import KeyHandler, { KEYDOWN } from 'react-key-handler';
 import { ThemeTypes } from '../../types';
 
 interface OwnProps {
+  children?: React.ReactNode;
   onClickOutside?: (e: React.SyntheticEvent<HTMLElement>) => void,
   backgroundOverlay?: boolean,
 }

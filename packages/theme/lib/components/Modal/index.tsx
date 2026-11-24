@@ -7,6 +7,7 @@ import { Icon, IconSymbol } from '../Icon';
 import { ModalWrapper } from '../ModalWrapper';
 
 interface OwnProps {
+  children?: React.ReactNode;
   classNameModalBody?: string,
   classNameModalContent?: string,
   title?: string,

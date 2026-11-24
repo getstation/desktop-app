@@ -156,4 +156,7 @@ class InputImpl extends React.Component<Props, {}> {
   }
 }
 
-export const Input = injectSheet(styles as IgnoreJSSNested<typeof styles>)(InputImpl);
+export type InputProps = OwnProps & React.HTMLProps<HTMLInputElement>;
+
+// explicit type: the inferred one cannot be named (it references a nested @emotion/core JSX augmentation)
+export const Input = injectSheet(styles as IgnoreJSSNested<typeof styles>)(InputImpl) as unknown as React.ComponentType<InputProps>;

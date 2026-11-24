@@ -9,7 +9,7 @@ const GradientColorsContext = createReactContext<string[]>(defaultGradientColors
 
 export interface GradientProviderProps {
   themeColors: string[];
-  children: React.Component
+  children?: React.ReactNode
 }
 
 /**
