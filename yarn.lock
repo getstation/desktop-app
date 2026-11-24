@@ -26264,18 +26264,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-addons-perf@npm:^15.4.2":
-  version: 15.4.2
-  resolution: "react-addons-perf@npm:15.4.2"
-  dependencies:
-    fbjs: "npm:^0.8.4"
-    object-assign: "npm:^4.1.0"
-  peerDependencies:
-    react-dom: ^15.4.2
-  checksum: 10c0/f701bb91533365f0a814895a13aa1e7127b0c68eac46109e163ff84b8c98c187c85e1b336ae3b2c12d60fb0bf72f63684a7a81b2571fe62d617bad1948390eaf
-  languageName: node
-  linkType: hard
-
 "react-apollo-hooks@npm:^0.4.5":
   version: 0.4.5
   resolution: "react-apollo-hooks@npm:0.4.5"
@@ -30050,7 +30038,6 @@ __metadata:
     raw-loader: "npm:^4.0.2 "
     re-reselect: "npm:^0.6.0"
     react: "npm:^18.3.1"
-    react-addons-perf: "npm:^15.4.2"
     react-apollo: "https://registry.npmjs.org/@magne4000/react-apollo/-/react-apollo-2.5.6.tgz"
     react-apollo-hooks: "npm:^0.4.5"
     react-click-outside: "github:tj/react-click-outside"

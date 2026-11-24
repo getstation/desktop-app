@@ -1,7 +1,7 @@
 import { ipcRenderer } from 'electron';
 import * as remote from '@electron/remote';
 import React from 'react';
-import ReactDOM from 'react-dom';
+import renderRoot from '../render-root';
 import { Provider } from 'react-redux';
 
 import '../utils/stat-cache';
@@ -34,7 +34,7 @@ document.addEventListener('keydown', event => {
 
 const render = (store) => {
   const AboutWindowContainer = require('./Container').default; // eslint-disable-line global-require
-  ReactDOM.render(
+  renderRoot(
     <Provider store={store}>
       <ConsoleErrorBoundary>
         <ReduxBasedGradientProvider>

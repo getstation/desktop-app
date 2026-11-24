@@ -3,7 +3,7 @@ import './utils/stat-cache';
 import './dotenv';
 import { webFrame, ipcRenderer } from 'electron';
 import React from 'react';
-import ReactDOM from 'react-dom';
+import renderRoot from './render-root';
 import { Provider } from 'react-redux';
 import { ApolloProvider } from 'react-apollo';
 import { ApolloProvider as ApolloHooksProvider } from 'react-apollo-hooks';
@@ -25,14 +25,6 @@ window.Notification = BxNotification;
 // prevent app pinch zomming
 webFrame.setVisualZoomLevelLimits(1, 1);
 
-if (process.env.STATION_REACT_PERF) {
-  const Perf = require('react-addons-perf'); // eslint-disable-line global-require
-  window.Perf = Perf;
-  // use like this:
-  // Perf.start() and then Perf.stop()
-  // Perf.printWasted()
-}
-
 const apolloClient = getGQlClient();
 
 const actionsEmitter = createActionsEmitter();
@@ -52,7 +44,7 @@ configureStore(actionsEmitter)
 const render = (store) => {
   const App = require('./containers/App').default; // eslint-disable-line global-require
 
-  ReactDOM.render(
+  renderRoot(
     <Provider store={store}>
       <ActionsBusReactContext.Provider value={{ actionsBus }}>
         <ApolloProvider client={apolloClient}>
