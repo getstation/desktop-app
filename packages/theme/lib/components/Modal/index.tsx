@@ -1,6 +1,6 @@
 import classNames from 'classnames';
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes } from '../../types';
 import { Button, Style } from '../Button';
 import { Icon, IconSymbol } from '../Icon';
@@ -104,7 +104,7 @@ const styles = (theme: ThemeTypes) => createStyles({
     ...theme.mixins.size('100%'),
     backgroundColor: 'rgba(255, 255, 255, 1)',
     '& svg': {
-      animation: `spin 1s linear infinite`,
+      animation: `$spin 1s linear infinite`,
     },
     zIndex: 1,
     borderRadius: BORDER_RADIUS,
@@ -121,7 +121,7 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class ModalImpl extends React.PureComponent<Props, {}> {
 

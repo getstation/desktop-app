@@ -2,8 +2,7 @@ import { Button, Input, InputType, Style, ThemeTypes as Theme } from '@getstatio
 // @ts-ignore: no declaration file
 import * as isBlank from 'is-blank';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../ui/injectSheet';
 import { AddPasswordManagerAction, ConfigurationStep } from '../../duck';
 import Providers from '../../providers';
 import { Provider } from '../../types';

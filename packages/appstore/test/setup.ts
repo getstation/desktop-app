@@ -18,43 +18,6 @@ const IGNORED: RegExp[] = [
   /\[JSS\] Rule is not linked\. Missing sheet option "link: true"\./,
 ];
 
-/**
- * React warns once per component about unprefixed lifecycles
- * ("componentWillMount has been renamed ... Please update the following components: A, B").
- * Components from @getstation/theme and its react-jss v8 HOCs still use them (known debt,
- * removed with the theme / react-jss upgrade). Only these names are tolerated:
- * any appstore component in that list still fails the test.
- */
-const KNOWN_LEGACY_LIFECYCLE_COMPONENTS = /^(Jss\(.+\)|ThemeProvider)$/;
-
-const isKnownLegacyLifecycleWarning = (message: string): boolean => {
-  if (!/(componentWill\w+) has been renamed/.test(message)) {
-    return false;
-  }
-  const match = message.match(/Please update the following components: (?:%s )?(.+)$/m);
-  if (!match) {
-    return false;
-  }
-  // component names may contain commas inside parentheses, e.g. Jss(Foo(Bar))
-  const names = match[1].split(/,\s*(?![^()]*\))/).map(name => name.trim());
-  return names.every(name => KNOWN_LEGACY_LIFECYCLE_COMPONENTS.test(name));
-};
-
-/**
- * React 18.3 warns about the legacy context API ("X uses the legacy childContextTypes API ...").
- * It still works until React 19. Only react-jss v8 / theming components are tolerated (known debt,
- * removed with the react-jss upgrade). Any other component still fails the test.
- */
-const KNOWN_LEGACY_CONTEXT_COMPONENTS = /^(Jss\(.+\)|ThemeProvider|WithTheme\(.+\))$/;
-
-const isKnownLegacyContextWarning = (message: string): boolean => {
-  if (!/uses the legacy (childContextTypes|contextTypes) API/.test(message)) {
-    return false;
-  }
-  const match = message.match(/legacy-context%s\s*(.+)$/m);
-  return !!match && KNOWN_LEGACY_CONTEXT_COMPONENTS.test(match[1].trim());
-};
-
 type ConsoleMethod = 'error' | 'warn';
 const METHODS: ConsoleMethod[] = ['error', 'warn'];
 
@@ -67,8 +30,7 @@ beforeEach(() => {
     originals[method] = console[method];
     console[method] = (...args: any[]) => {
       const message = args.map(String).join(' ');
-      if (!IGNORED.some(pattern => pattern.test(message)) && !isKnownLegacyLifecycleWarning(message)
-        && !isKnownLegacyContextWarning(message)) {
+      if (!IGNORED.some(pattern => pattern.test(message))) {
         captured.push(`console.${method}: ${message}`);
       }
     };

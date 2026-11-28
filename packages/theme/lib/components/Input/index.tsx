@@ -1,7 +1,7 @@
 import { theme } from '../../jss';
 import classNames from 'classnames';
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { IgnoreJSSNested } from '../../types';
 
 export enum InputSize {
@@ -90,7 +90,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<IgnoreJSSNested<typeof styles>, {}> & React.HTMLProps<HTMLInputElement>;
+type Props = OwnProps & WithStylesProps<IgnoreJSSNested<typeof styles>> & React.HTMLProps<HTMLInputElement>;
 
 class InputImpl extends React.Component<Props, {}> {
 

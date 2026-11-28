@@ -1,8 +1,7 @@
 import { Modal } from '@getstation/theme';
 import * as remote from '@electron/remote';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
 import { bindActionCreators, compose } from 'redux';
 // @ts-ignore: no declaration file

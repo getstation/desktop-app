@@ -1,11 +1,10 @@
 import * as React from 'react';
-import { ThemeProvider } from 'react-jss'
 import { addDecorator, configure } from '@storybook/react';
 import { withOptions } from '@storybook/addon-options';
 import { withNotes } from '@storybook/addon-notes';
 import { withInfo } from '@storybook/addon-info';
 
-import { BrowserXThemeProvider, withBrowserXTheme } from '@getstation/theme';
+import { BrowserXThemeProvider } from '@getstation/theme';
 import StoryRouter from 'storybook-react-router';
 
 withOptions({
@@ -32,18 +31,11 @@ const style = {
   WebkitFontSmoothing: 'antialiased',
 };
 
-// Used to extract `react-jss`'s Theme provided with `react-jss` v8
-// in `@getstation/theme` and provide it back in `react-jss` v10.
-// @ts-ignore theme types mismatch
-const ThemeForwarder = withBrowserXTheme(ThemeProvider);
-
 addDecorator((story) => (
   <BrowserXThemeProvider>
-    <ThemeForwarder>
-      <div style={style} >
-        {story()}
-      </div>
-    </ThemeForwarder>
+    <div style={style} >
+      {story()}
+    </div>
   </BrowserXThemeProvider>
 ));
 

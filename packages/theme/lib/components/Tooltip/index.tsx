@@ -2,7 +2,7 @@ import PopperJS from 'popper.js';
 import * as React from 'react';
 // @ts-ignore: no declaration file
 import ReactHoverObserver from 'react-hover-observer';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { Manager, Popper, Reference } from 'react-popper';
 import classNames = require('classnames');
 
@@ -40,7 +40,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<typeof styles, {}>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class TooltipImpl extends React.PureComponent<Props, State> {
   static defaultProps = {

@@ -1,21 +1,15 @@
-import { BrowserXThemeProvider, withBrowserXTheme } from '@getstation/theme';
+import { BrowserXThemeProvider } from '@getstation/theme';
 import { render, RenderOptions, RenderResult } from '@testing-library/react';
 import { InMemoryCache } from 'apollo-cache-inmemory';
 import { ApolloClient } from 'apollo-client';
 import { ApolloLink, Observable } from 'apollo-link';
 import * as React from 'react';
 import { ApolloProvider } from 'react-apollo';
-import { ThemeProvider } from 'react-jss';
 import { Provider } from 'react-redux';
 import { MemoryRouter } from 'react-router-dom';
 import { createStore, Store } from 'redux';
 
 import rootReducer from '../src/reducers';
-
-// Same bridge as in src/app.tsx: the theme library provides its react-jss v8
-// theme, this forwards it to the react-jss v10 used by appstore components.
-// @ts-ignore theme types mismatch
-const ThemeForwarder = withBrowserXTheme(ThemeProvider);
 
 /**
  * Maps a GraphQL operation name to the `data` it should resolve with.
@@ -62,11 +56,9 @@ export const renderWithProviders = (
     <Provider store={store}>
       <ApolloProvider client={apolloClient}>
         <BrowserXThemeProvider>
-          <ThemeForwarder>
-            <MemoryRouter initialEntries={[route]}>
-              {children}
-            </MemoryRouter>
-          </ThemeForwarder>
+          <MemoryRouter initialEntries={[route]}>
+            {children}
+          </MemoryRouter>
         </BrowserXThemeProvider>
       </ApolloProvider>
     </Provider>

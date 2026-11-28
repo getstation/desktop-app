@@ -2964,7 +2964,6 @@ __metadata:
     "@types/ms": "npm:^0.7.30"
     "@types/react": "npm:^18.3.32"
     "@types/react-dom": "npm:^18.3.7"
-    "@types/react-jss": "npm:^8.6.3"
     "@types/react-select": "npm:^3.0.4"
     "@types/shortid": "npm:^0.0.29"
     "@types/storybook__addon-actions": "npm:^3.4.0"
@@ -2982,7 +2981,6 @@ __metadata:
     cross-env: "npm:^6.0.3"
     glob: "npm:^7.1.6"
     jest: "npm:^26.6.3"
-    jss-nested: "npm:^6.0.1"
     linked-map: "npm:^2.2.2"
     mousetrap: "npm:^1.6.5"
     ms: "npm:^2.1.1"
@@ -2991,7 +2989,7 @@ __metadata:
     react-debounce-input: "npm:^3.2.0"
     react-dom: "npm:^18.3.1"
     react-hover-observer: "npm:^2.1.0"
-    react-jss: "npm:^8.6.1"
+    react-jss: "npm:^10.10.0"
     react-key-handler: "npm:1.0.1"
     react-popper: "npm:^1.3.4"
     react-select: "npm:^3.0.4"
@@ -6799,16 +6797,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/jss@npm:*":
-  version: 9.5.8
-  resolution: "@types/jss@npm:9.5.8"
-  dependencies:
-    csstype: "npm:^2.0.0"
-    indefinite-observable: "npm:^1.0.1"
-  checksum: 10c0/27d02fb91572734820c2ff66f53d6766c469e496b8dabb037c3b99bc77ffa94a56c43559b1d69b7c41689dbdfb48871933beeeb25d3ff6b54ea564a7c14bf4cc
-  languageName: node
-  linkType: hard
-
 "@types/jwt-decode@npm:^2.2.1":
   version: 2.2.1
   resolution: "@types/jwt-decode@npm:2.2.1"
@@ -7127,18 +7115,6 @@ __metadata:
   peerDependencies:
     "@types/react": ^18.0.0
   checksum: 10c0/8bd309e2c3d1604a28a736a24f96cbadf6c05d5288cfef8883b74f4054c961b6b3a5e997fd5686e492be903c8f3380dba5ec017eff3906b1256529cd2d39603e
-  languageName: node
-  linkType: hard
-
-"@types/react-jss@npm:^8.6.3":
-  version: 8.6.4
-  resolution: "@types/react-jss@npm:8.6.4"
-  dependencies:
-    "@types/jss": "npm:*"
-    "@types/react": "npm:*"
-    "@types/theming": "npm:*"
-    csstype: "npm:^2.0.0"
-  checksum: 10c0/24765b88f75a25848132b578b5b5dbd0aa371143dd811aa57d9fb66f5d866e44b17c3b26bcbbc9dad0dec89c07f3d3609ba27246835138c672e8ca2fbb351267
   languageName: node
   linkType: hard
 
@@ -7493,15 +7469,6 @@ __metadata:
   dependencies:
     "@types/jest": "npm:*"
   checksum: 10c0/91f7b15e8813b515912c54da44464fb60ecf21162b7cae2272fcb3918074f4e1387dc2beca1f5041667e77b76b34253c39675ea4e0b3f28f102d8cc87fdba9fa
-  languageName: node
-  linkType: hard
-
-"@types/theming@npm:*":
-  version: 1.3.3
-  resolution: "@types/theming@npm:1.3.3"
-  dependencies:
-    "@types/react": "npm:*"
-  checksum: 10c0/26c4b82559a06ab65aa2febf3bf29861a6e34b11fab88fdad3ff19acb9387a2cc88370afcd58b5f4cec930579818ca7df1879950988902cef24a55f8bf2a49ad
   languageName: node
   linkType: hard
 
@@ -10437,13 +10404,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"brcast@npm:^3.0.1":
-  version: 3.0.2
-  resolution: "brcast@npm:3.0.2"
-  checksum: 10c0/7a23ec79cac00f3cb5c27e3550103acb369fbf53f5fc93f50be9cddf89247d0a2b8bfc143cb572eb146a65a270c919808efb5f141962899176c8ea1cb2aab17e
-  languageName: node
-  linkType: hard
-
 "brorand@npm:^1.0.1, brorand@npm:^1.1.0":
   version: 1.1.0
   resolution: "brorand@npm:1.1.0"
@@ -12644,15 +12604,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"css-vendor@npm:^0.3.8":
-  version: 0.3.8
-  resolution: "css-vendor@npm:0.3.8"
-  dependencies:
-    is-in-browser: "npm:^1.0.2"
-  checksum: 10c0/8489ee1d83209ca6323d0158000413ec56387f567554c139ec2769c535858ff3a25c2a209540a670cf0586e82da2f6bea753f598e5eaa4b6327d07558b7aea31
-  languageName: node
-  linkType: hard
-
 "css-vendor@npm:^2.0.8":
   version: 2.0.8
   resolution: "css-vendor@npm:2.0.8"
@@ -12750,7 +12701,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"csstype@npm:^2.0.0, csstype@npm:^2.5.7":
+"csstype@npm:^2.5.7":
   version: 2.6.21
   resolution: "csstype@npm:2.6.21"
   checksum: 10c0/e07f27f2100bce9890bb4c3cb9263af97388f0d99b50073b663f1e363fa51b68ac7e2c8a612cd911d2b33c52d83afd1b0b8bc4de1d3ca76ee019a230295daffb
@@ -18380,7 +18331,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hoist-non-react-statics@npm:^2.3.1, hoist-non-react-statics@npm:^2.5.0":
+"hoist-non-react-statics@npm:^2.3.1":
   version: 2.5.5
   resolution: "hoist-non-react-statics@npm:2.5.5"
   checksum: 10c0/79c204446a61ad490cc9342b2deeedea5a17f03a5fc091f367b6c08f29387c8d5578634ebfb8733043422a5e1182b372893d63f8737ac4b75da3a2ec4a316162
@@ -18756,7 +18707,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"hyphenate-style-name@npm:^1.0.2, hyphenate-style-name@npm:^1.0.3":
+"hyphenate-style-name@npm:^1.0.3":
   version: 1.1.0
   resolution: "hyphenate-style-name@npm:1.1.0"
   checksum: 10c0/bfe88deac2414a41a0d08811e277c8c098f23993d6a1eb17f14a0f11b54c4d42865a63d3cfe1914668eefb9a188e2de58f38b55a179a238fd1fef606893e194f
@@ -18981,15 +18932,6 @@ __metadata:
   version: 0.1.4
   resolution: "imurmurhash@npm:0.1.4"
   checksum: 10c0/8b51313850dd33605c6c9d3fd9638b714f4c4c40250cff658209f30d40da60f78992fb2df5dabee4acf589a6a82bbc79ad5486550754bd9ec4e3fc0d4a57d6a6
-  languageName: node
-  linkType: hard
-
-"indefinite-observable@npm:^1.0.1":
-  version: 1.0.2
-  resolution: "indefinite-observable@npm:1.0.2"
-  dependencies:
-    symbol-observable: "npm:1.2.0"
-  checksum: 10c0/19eac6e1e3cbef9dee6b1af55293e0a89f2464413bc61ddc52a660511047d72df6b40fa9350cf7d371dc1670caa6ca0056bb57f39ad439f0278728247aaef68b
   languageName: node
   linkType: hard
 
@@ -21835,77 +21777,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jss-camel-case@npm:^6.1.0":
-  version: 6.1.0
-  resolution: "jss-camel-case@npm:6.1.0"
-  dependencies:
-    hyphenate-style-name: "npm:^1.0.2"
-  peerDependencies:
-    jss: ^9.7.0
-  checksum: 10c0/6bc911285e94851e2c779b56fd0af44a13843665733c3a48f22214b8c1a922aa86a85e5385cfa54f70aece54d51ba81730f0223b338ae4691cda09ef73cd1849
-  languageName: node
-  linkType: hard
-
-"jss-compose@npm:^5.0.0":
-  version: 5.0.0
-  resolution: "jss-compose@npm:5.0.0"
-  dependencies:
-    warning: "npm:^3.0.0"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/60a5f26517349353a3d01cadfd77f9ee27153317c9fb14cae59769ec15f26af6e793f8ac1cd8bf4b3a6695518f889f05a20f21419f518baad4fb37e1145fbe75
-  languageName: node
-  linkType: hard
-
-"jss-default-unit@npm:^8.0.2":
-  version: 8.0.2
-  resolution: "jss-default-unit@npm:8.0.2"
-  peerDependencies:
-    jss: ^9.4.0
-  checksum: 10c0/1fe7fc310d3bd011d4f326ada8504c2c7d43e681fab4160053285b25c9f95928d812d9e807da4370aed69ef849009315bdfed2a59ffda528a6d1527b3cb3ad51
-  languageName: node
-  linkType: hard
-
-"jss-expand@npm:^5.3.0":
-  version: 5.3.0
-  resolution: "jss-expand@npm:5.3.0"
-  peerDependencies:
-    jss: ^9.4.0
-  checksum: 10c0/848b4a83fe7d823f8578e2b4a782901f942c73e71526e3f43ab72e662471249f77a1cd0cfc4d7941c6f720097d17a020bfa4166b5d829c497b82314689152254
-  languageName: node
-  linkType: hard
-
-"jss-extend@npm:^6.2.0":
-  version: 6.2.0
-  resolution: "jss-extend@npm:6.2.0"
-  dependencies:
-    warning: "npm:^3.0.0"
-  peerDependencies:
-    jss: ^9.7.0
-  checksum: 10c0/14409fc4f334305ec83e2bb7f8cbdb738ff63cf21f854be2eefd782972dcde73116073abaeae868dcc4224749c3d3d001aa38d112fd258e80e27888b2d896b72
-  languageName: node
-  linkType: hard
-
-"jss-global@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "jss-global@npm:3.0.0"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/32f49da2a95fbd090c294aee61859cdd9110fb222dc02ea20f4546edc62405e042e4f941f0339986577baf78ed3e39f3282c9f716f719303c306448a0e630102
-  languageName: node
-  linkType: hard
-
-"jss-nested@npm:^6.0.1":
-  version: 6.0.1
-  resolution: "jss-nested@npm:6.0.1"
-  dependencies:
-    warning: "npm:^3.0.0"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/e7c994ea5bd423e7d1613a4d1ae1c320aa9607206c8d09cadcbe1288c8babd2a606fc837cdc057b034f9246b3bf30850272eba467947749756e59f60810779c1
-  languageName: node
-  linkType: hard
-
 "jss-plugin-camel-case@npm:10.10.0":
   version: 10.10.0
   resolution: "jss-plugin-camel-case@npm:10.10.0"
@@ -22056,57 +21927,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"jss-preset-default@npm:^4.3.0":
-  version: 4.5.0
-  resolution: "jss-preset-default@npm:4.5.0"
-  dependencies:
-    jss-camel-case: "npm:^6.1.0"
-    jss-compose: "npm:^5.0.0"
-    jss-default-unit: "npm:^8.0.2"
-    jss-expand: "npm:^5.3.0"
-    jss-extend: "npm:^6.2.0"
-    jss-global: "npm:^3.0.0"
-    jss-nested: "npm:^6.0.1"
-    jss-props-sort: "npm:^6.0.0"
-    jss-template: "npm:^1.0.1"
-    jss-vendor-prefixer: "npm:^7.0.0"
-  peerDependencies:
-    jss: ^9.7.0
-  checksum: 10c0/00065df2962f1a422fb2ea49895309b3c98a7fca817bb40c168624e1d19eb1a1a84ded29e2c88f368b4f47f906a0ac1f3c609ade667f3f9c27536258a8267cf4
-  languageName: node
-  linkType: hard
-
-"jss-props-sort@npm:^6.0.0":
-  version: 6.0.0
-  resolution: "jss-props-sort@npm:6.0.0"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/74d5a062d2dcea116c1af8fc0647f4a1f4ccf17fc1a9730ed61f662a2697550b75d63a332889a1df3064d6d46b73f7ba18dbe397dfdbb3403e67c6fa3ce633af
-  languageName: node
-  linkType: hard
-
-"jss-template@npm:^1.0.1":
-  version: 1.0.1
-  resolution: "jss-template@npm:1.0.1"
-  dependencies:
-    warning: "npm:^3.0.0"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/48eba63fbaedc1cf7e518a4587a2bee562f47a9a92209dec028b4a2f0a2ab327604cfa4920867e8b008cce15a1b31e38bbc191079648e19d7c82dae7fb3ccc3e
-  languageName: node
-  linkType: hard
-
-"jss-vendor-prefixer@npm:^7.0.0":
-  version: 7.0.0
-  resolution: "jss-vendor-prefixer@npm:7.0.0"
-  dependencies:
-    css-vendor: "npm:^0.3.8"
-  peerDependencies:
-    jss: ^9.0.0
-  checksum: 10c0/e64b7bfb1c84a526bd2858300b343c1a98348b09858ae72b288ac76263678a28c6fa32ac432abcba88795f8ef5577e19dada772e7fb5b64b802542271a92e9b7
-  languageName: node
-  linkType: hard
-
 "jss@npm:10.10.0, jss@npm:^10.10.0":
   version: 10.10.0
   resolution: "jss@npm:10.10.0"
@@ -22116,17 +21936,6 @@ __metadata:
     is-in-browser: "npm:^1.1.3"
     tiny-warning: "npm:^1.0.2"
   checksum: 10c0/aa5e743a3f40d6df05ae951c6913b6495ef42b3e9539f6875c32bf01c42ab405bd91038d6feca2ed5c67a2947111b0137213983089e2a310ee11fc563208ad61
-  languageName: node
-  linkType: hard
-
-"jss@npm:^9.7.0":
-  version: 9.8.7
-  resolution: "jss@npm:9.8.7"
-  dependencies:
-    is-in-browser: "npm:^1.1.3"
-    symbol-observable: "npm:^1.1.0"
-    warning: "npm:^3.0.0"
-  checksum: 10c0/8f9082dd0e4e36a004160fd33fcbcd5c18e92e3f6faeec0e5c04e7c5f299beac4501c391f7cdd1c3eeeafba42d8de1e76b7b947f30806717f1dd72888a780e17
   languageName: node
   linkType: hard
 
@@ -27057,21 +26866,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-jss@npm:^8.4.0, react-jss@npm:^8.6.1":
-  version: 8.6.1
-  resolution: "react-jss@npm:8.6.1"
-  dependencies:
-    hoist-non-react-statics: "npm:^2.5.0"
-    jss: "npm:^9.7.0"
-    jss-preset-default: "npm:^4.3.0"
-    prop-types: "npm:^15.6.0"
-    theming: "npm:^1.3.0"
-  peerDependencies:
-    react: ">=0.13"
-  checksum: 10c0/ac839438354682cd24306c2d2e8b702dd0a04053dda79a7a4b86b2e53bea06412088c897847a4bc05488f6f6ba69e866b33d89006b469b356981703bf813bdf2
-  languageName: node
-  linkType: hard
-
 "react-key-handler@npm:1.0.1":
   version: 1.0.1
   resolution: "react-key-handler@npm:1.0.1"
@@ -30166,6 +29960,7 @@ __metadata:
     "@types/global-tunnel-ng": "npm:^2.1.0"
     "@types/got": "npm:^9.4.0"
     "@types/graphql": "npm:14.0.2"
+    "@types/hoist-non-react-statics": "npm:^3.3.1"
     "@types/inquirer": "npm:^6.0.0"
     "@types/is-blank": "npm:^2.1.0"
     "@types/is-empty": "npm:^1.2.0"
@@ -30284,6 +30079,7 @@ __metadata:
     graphql-tag: "npm:^2.6.1"
     graphql-tools: "npm:^4.0.3"
     handlebars: "npm:^4.0.6"
+    hoist-non-react-statics: "npm:^3.3.2"
     html-webpack-plugin: "npm:^4.5.2"
     immutable: "npm:^3.8.1"
     immutable-devtools: "npm:0.0.7"
@@ -30297,7 +30093,6 @@ __metadata:
     jest-svg-transformer: "npm:^1.0.0"
     join-array: "npm:^1.1.3"
     jsdom: "npm:^9.8.3"
-    jss-nested: "npm:^6.0.1"
     jwt-decode: "npm:^2.2.0"
     keycode: "npm:^2.2.0"
     kuler: "npm:^2.0.0"
@@ -30346,7 +30141,7 @@ __metadata:
     react-hover-observer: "npm:^2.1.0"
     react-image: "npm:^1.3.1"
     react-immutable-proptypes: "npm:^2.1.0"
-    react-jss: "npm:^8.4.0"
+    react-jss: "npm:^10.10.0"
     react-key-handler: "npm:^1.0.1"
     react-lottie: "npm:^1.2.3"
     react-merge-refs: "npm:^1.0.0"
@@ -31072,7 +30867,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"symbol-observable@npm:1.2.0, symbol-observable@npm:^1.0.2, symbol-observable@npm:^1.0.3, symbol-observable@npm:^1.0.4, symbol-observable@npm:^1.1.0, symbol-observable@npm:^1.2.0":
+"symbol-observable@npm:^1.0.2, symbol-observable@npm:^1.0.3, symbol-observable@npm:^1.0.4, symbol-observable@npm:^1.1.0, symbol-observable@npm:^1.2.0":
   version: 1.2.0
   resolution: "symbol-observable@npm:1.2.0"
   checksum: 10c0/009fee50798ef80ed4b8195048288f108b03de162db07493f2e1fd993b33fafa72d659e832b584da5a2427daa78e5a738fb2a9ab027ee9454252e0bedbcd1fdc
@@ -31355,20 +31150,6 @@ __metadata:
   version: 0.2.0
   resolution: "text-table@npm:0.2.0"
   checksum: 10c0/02805740c12851ea5982686810702e2f14369a5f4c5c40a836821e3eefc65ffeec3131ba324692a37608294b0fd8c1e55a2dd571ffed4909822787668ddbee5c
-  languageName: node
-  linkType: hard
-
-"theming@npm:^1.3.0":
-  version: 1.3.0
-  resolution: "theming@npm:1.3.0"
-  dependencies:
-    brcast: "npm:^3.0.1"
-    is-function: "npm:^1.0.1"
-    is-plain-object: "npm:^2.0.1"
-    prop-types: "npm:^15.5.8"
-  peerDependencies:
-    react: ">=0.15"
-  checksum: 10c0/645ffdc4562327f85e9b67fa28edfff139c935d0c22230b7f91edb44b521b74e8ce4dd2b822f4bf01b9a8805404a25fd5babb894c7e2115369cf20c5bff75697
   languageName: node
   linkType: hard
 
@@ -33222,15 +33003,6 @@ __metadata:
   dependencies:
     makeerror: "npm:1.0.12"
   checksum: 10c0/a17e037bccd3ca8a25a80cb850903facdfed0de4864bd8728f1782370715d679fa72e0a0f5da7c1c1379365159901e5935f35be531229da53bbfc0efdabdb48e
-  languageName: node
-  linkType: hard
-
-"warning@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "warning@npm:3.0.0"
-  dependencies:
-    loose-envify: "npm:^1.0.0"
-  checksum: 10c0/6a2a56ab3139d3927193d926a027e74e1449fa47cc692feea95f8a81a4bb5b7f10c312def94cce03f3b58cb26ba3247858e75d17d596451d2c483a62e8204705
   languageName: node
   linkType: hard
 

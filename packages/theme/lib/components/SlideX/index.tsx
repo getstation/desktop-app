@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { IgnoreJSSNested } from '../../types';
 
 interface OwnProps {
@@ -29,7 +29,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<IgnoreJSSNested<typeof styles>, {}>;
+type Props = OwnProps & WithStylesProps<IgnoreJSSNested<typeof styles>>;
 
 class SlideXImpl extends React.PureComponent<Props, {}> {
 

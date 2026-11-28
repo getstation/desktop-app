@@ -1,6 +1,5 @@
 import * as React from 'react';
-// @ts-ignore no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import * as classNames from 'classnames';
 import * as shortid from 'shortid';
 
@@ -61,7 +60,7 @@ type Props = OwnProps & GraphQLProps;
     },
     paddingTop: '8px',
     '&$scaleUpAnimation': {
-      animation: 'app-dock-icon-scale-up .5s cubic-bezier(0.2, 0, 0, 1)',
+      animation: '$app-dock-icon-scale-up .5s cubic-bezier(0.2, 0, 0, 1)',
     },
   },
   imageLowOpacity: {

@@ -1,8 +1,7 @@
 import { GradientType, InjectedProps as withGradientProps, withGradient } from '@getstation/theme';
 import * as React from 'react';
 import { compose } from 'react-apollo';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
 import { CSSTransition } from 'react-transition-group';
 import { StationState } from '../../types';

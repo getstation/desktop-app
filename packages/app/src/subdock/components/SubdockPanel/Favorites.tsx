@@ -1,8 +1,7 @@
 import * as React from 'react';
 import * as ReactApolloHooks from 'react-apollo-hooks';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../ui/injectSheet';
 import * as classNames from 'classnames';
 
 import { MinimalSubdockApplication } from '../SubdockItem';

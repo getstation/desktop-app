@@ -3,7 +3,7 @@ import classNames from 'classnames';
 import * as remote from '@electron/remote';
 import PropTypes from 'prop-types';
 import React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 import { connect } from 'react-redux';
 import { bindActionCreators } from 'redux';
 import { toggleMaximize } from '../app/duck';

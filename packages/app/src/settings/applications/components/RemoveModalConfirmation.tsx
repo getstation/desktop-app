@@ -2,8 +2,7 @@ import { Modal } from '@getstation/theme';
 import * as Immutable from 'immutable';
 import * as pluralize from 'pluralize';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../ui/injectSheet';
 import List from '../../../common/components/List';
 import { ListItemType } from '../../../common/components/ListItem';
 import { Instances, Instance } from '../types';

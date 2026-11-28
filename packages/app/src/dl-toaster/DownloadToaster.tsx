@@ -1,7 +1,6 @@
 import * as React from 'react';
 import { connect } from 'react-redux';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 import * as Immutable from 'immutable';
 import { TransitionGroup, CSSTransition } from 'react-transition-group';
 import { compose, bindActionCreators } from 'redux';

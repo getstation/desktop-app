@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 // @ts-ignore: no declaration file
 import KeyHandler, { KEYDOWN } from 'react-key-handler';
 
@@ -24,7 +24,7 @@ const styles = (theme: ThemeTypes) => ({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class ModalWrapperImpl extends React.PureComponent<Props, {}> {
   public static defaultProps = {

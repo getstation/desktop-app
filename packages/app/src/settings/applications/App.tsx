@@ -3,8 +3,7 @@ import * as classNames from 'classnames';
 import { Iterable, List } from 'immutable';
 import * as React from 'react';
 import { compose } from 'react-apollo';
-// @ts-ignore no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
 import { bindActionCreators } from 'redux';
 import { oc } from 'ts-optchain';

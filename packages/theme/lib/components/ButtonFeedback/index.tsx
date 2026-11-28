@@ -1,6 +1,6 @@
 import classNames from 'classnames';
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { ThemeTypes } from '../../types';
 import { Button, ButtonProps } from '../Button';
 
@@ -42,7 +42,7 @@ const styles = (theme: ThemeTypes) => ({
   },
 });
 
-type Props = ButtonProps & WithSheet<typeof styles>;
+type Props = ButtonProps & WithStylesProps<typeof styles>;
 
 class ButtonFeedbackImpl extends React.PureComponent<Props, State> {
 

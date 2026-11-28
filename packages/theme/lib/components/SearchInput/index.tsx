@@ -2,7 +2,7 @@ import { Icon, IconSymbol } from '../Icon';
 import * as Mousetrap from 'mousetrap';
 import * as React from 'react';
 import { DebounceInput } from 'react-debounce-input';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes } from '../../types';
 
 export interface OwnProps {
@@ -39,7 +39,7 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class SearchInputImpl extends React.PureComponent<Props, {}> {
   inputRef: any;

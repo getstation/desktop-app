@@ -1,7 +1,6 @@
 import { Button, Icon, ThemeTypes as Theme } from '@getstation/theme';
 import * as React from 'react';
-// @ts-ignore : no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { compose } from 'react-apollo';
 import * as shortid from 'shortid';
 import { oc } from 'ts-optchain';

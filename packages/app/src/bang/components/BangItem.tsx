@@ -6,8 +6,7 @@ import {
 } from '@getstation/theme';
 import * as classNames from 'classnames';
 import * as React from 'react';
-// @ts-ignore no ts definitions
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 import AppIcon from '../../dock/components/AppIcon';
 import { SearchPaneItemSelectedItem } from '../duck';

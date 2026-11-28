@@ -1,8 +1,7 @@
 import { ThemeTypes } from '@getstation/theme';
 import { Iterable } from 'immutable';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import ListItem, { ListItemType } from './ListItem';
 
 interface Classes {

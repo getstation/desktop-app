@@ -1,15 +1,11 @@
 import * as React from 'react';
-import { ThemeProvider, jss, withTheme } from 'react-jss';
-// @ts-ignore: no typing declaration for 'jss-nested'
-import jssNested from 'jss-nested';
+import { ThemeProvider, withTheme } from 'react-jss';
 import { theme } from './jss';
 import { ThemeTypes } from './types';
 
 export interface BrowserXThemeProviderProps {
   children: any,
 }
-
-jss.use(jssNested());
 
 /**
  * BrowserXThemeProvider

@@ -3,8 +3,7 @@ import { Button, Style, ThemeTypes as Theme } from '@getstation/theme';
 import * as networkErrors from 'chromium-net-errors';
 import Maybe from 'graphql/tsutils/Maybe';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export interface Classes {
   container: string,
