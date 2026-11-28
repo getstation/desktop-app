@@ -27185,24 +27185,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-redux@npm:^5.1.2":
-  version: 5.1.2
-  resolution: "react-redux@npm:5.1.2"
-  dependencies:
-    "@babel/runtime": "npm:^7.1.2"
-    hoist-non-react-statics: "npm:^3.3.0"
-    invariant: "npm:^2.2.4"
-    loose-envify: "npm:^1.1.0"
-    prop-types: "npm:^15.6.1"
-    react-is: "npm:^16.6.0"
-    react-lifecycles-compat: "npm:^3.0.0"
-  peerDependencies:
-    react: ^0.14.0 || ^15.0.0-0 || ^16.0.0-0
-    redux: ^2.0.0 || ^3.0.0 || ^4.0.0-0
-  checksum: 10c0/3b8675ff45081181ccac1213a356fab3bfbf84e13639cc483f2e2dd8bb20ff2ec50fd47dfb46ed02b6df0f5fc23acafd5f9951c484cd98126db292341571557f
-  languageName: node
-  linkType: hard
-
 "react-redux@npm:^7.2.9":
   version: 7.2.9
   resolution: "react-redux@npm:7.2.9"
@@ -30369,7 +30351,7 @@ __metadata:
     react-lottie: "npm:^1.2.3"
     react-merge-refs: "npm:^1.0.0"
     react-popper: "npm:^1.3.4"
-    react-redux: "npm:^5.1.2"
+    react-redux: "npm:^7.2.9"
     react-resize-detector: "npm:^1.1.0"
     react-svg-inline: "npm:^2.1.0"
     react-tether: "npm:^0.6.1"
