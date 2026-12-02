@@ -5,6 +5,8 @@ type Query {
   hideMainMenu: Boolean,
   """ Minimize application to tray icon """
   minimizeToTray: Boolean,
+  """ Open links clicked in an application in the default browser instead of a new window """
+  openLinksInDefaultBrowser: Boolean,
 
   promptDownloadEnabled: Boolean,
 
@@ -52,6 +54,8 @@ type Mutation {
   setHideMainMenu(hide: Boolean!): Boolean,
 
   setMinimizeToTray(enabled: Boolean!): Boolean,
+
+  setOpenLinksInDefaultBrowser(enabled: Boolean!): Boolean,
 
   setPromptDownload(enabled: Boolean!):Boolean
 

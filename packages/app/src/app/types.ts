@@ -8,6 +8,7 @@ export type StationApp = {
   autoLaunchEnabled: boolean,
   hideMainMenu: boolean,
   minimizeToTray: boolean,
+  openLinksInDefaultBrowser: boolean,
   isFullScreen: boolean,
   defaultDownloadFolder: string,
   downloadFolder: string,

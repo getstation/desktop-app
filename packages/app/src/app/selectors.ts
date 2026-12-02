@@ -23,6 +23,9 @@ export const getAppHideMainMenuStatus = (state: StationState): boolean | undefin
 export const getAppMinimizeToTrayStatus = (state: StationState): boolean | undefined =>
   getStationStatus(state).get('minimizeToTray');
 
+export const getAppOpenLinksInDefaultBrowserStatus = (state: StationState): boolean | undefined =>
+  getStationStatus(state).get('openLinksInDefaultBrowser');
+
 export const areBetaIncludedInUpdates = (state: StationState): boolean =>
   state.getIn(['app', 'includesBetaInUpdates'], false);
 
