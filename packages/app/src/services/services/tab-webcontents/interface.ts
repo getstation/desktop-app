@@ -31,6 +31,8 @@ export class TabWebContentsService extends ServiceBase implements RPC.Interface<
   executeJavaScript(webContentsId: number, code: string, userGesture?: boolean): Promise<any> { }
   // @ts-ignore
   askAutoLoginCredentials(webContentsId: number): Promise<void> { }
+  // @ts-ignore
+  setOpenLinksInDefaultBrowser(enabled: boolean): Promise<void> { }
 
   // -- Providers --
   // Providers are a way to inject dependencies into a Service implementation.

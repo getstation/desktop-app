@@ -39,6 +39,7 @@ export class TabWebContentsServiceImpl extends TabWebContentsService implements 
   protected askAutoLogin: Subject<number>;
   protected requestId: number | null;
   protected loop: boolean;
+  protected openLinksInDefaultBrowser: boolean;
 
   constructor(uuid?: string) {
     super(uuid);
@@ -46,6 +47,7 @@ export class TabWebContentsServiceImpl extends TabWebContentsService implements 
     this.askAutoLogin = new Subject();
     this.requestId = null;
     this.loop = false;
+    this.openLinksInDefaultBrowser = false;
     this.initWebviewsListener();
   }
 
@@ -55,6 +57,10 @@ export class TabWebContentsServiceImpl extends TabWebContentsService implements 
         this.webviews.next(contents);
       }
     });
+  }
+
+  async setOpenLinksInDefaultBrowser(enabled: boolean) {
+    this.openLinksInDefaultBrowser = enabled;
   }
 
   async clearHistory(webContentsId: number) {
@@ -286,6 +292,10 @@ export class TabWebContentsServiceImpl extends TabWebContentsService implements 
         }
         else if (details.disposition === 'foreground-tab') {
           useDownloadHack = handleDownloadHack(wc, details.url);
+          if (this.openLinksInDefaultBrowser && !useDownloadHack && !this.isNewWindowForUserRequest(details)) {
+            provider.dispatchUrl(details.url, wc.id, DEFAULT_BROWSER);
+            return { action: 'deny' };
+          }
         }
 
         //vk: 2023.09.29 don't know how to verify this hack

@@ -27,6 +27,7 @@ import {
   ENABLE_AUTO_LAUNCH, enableAutoLaunch,
   HIDE_MAIN_MENU, hideMainMenu,
   MINIMIZE_TO_TRAY, minimizeToTray,
+  OPEN_LINKS_IN_DEFAULT_BROWSER, openLinksInDefaultBrowser, setOpenLinksInDefaultBrowser,
   INCLUDE_BETA_IN_UPDATES,
   keyboardLayoutChanged,
   OPEN_PROCESS_MANAGER,
@@ -47,6 +48,7 @@ import {
   getAppAutoLaunchEnabledStatus,
   getAppHideMainMenuStatus,
   getAppMinimizeToTrayStatus,
+  getAppOpenLinksInDefaultBrowserStatus,
   getPromptDownloadEnabled,
   isFullyReady,
   isKbdShortcutsOverlayVisible
@@ -119,6 +121,17 @@ function* sagaMinimizeToTray({ enable }) {
   else {
     yield call([services.electronApp, services.electronApp.hideTrayIcon]);
   }
+}
+
+function* sagaSyncOpenLinksInDefaultBrowser() {
+  const isEnabled = yield select(getAppOpenLinksInDefaultBrowserStatus);
+
+  yield put(openLinksInDefaultBrowser(Boolean(isEnabled)));
+}
+
+function* sagaOpenLinksInDefaultBrowser({ enable }) {
+  yield call([services.tabWebContents, services.tabWebContents.setOpenLinksInDefaultBrowser], enable);
+  yield put(setOpenLinksInDefaultBrowser(enable));
 }
 
 function* sagaTogglePromptDownload({ promptDownload }) {
@@ -297,10 +310,12 @@ export default function* main(bxApp) {
     takeEveryWitness(REHYDRATION_COMPLETE, sagaSyncAutoLaunch),
     takeEveryWitness(REHYDRATION_COMPLETE, sagaSyncHideMainMenu),
     takeEveryWitness(REHYDRATION_COMPLETE, sagaSyncMinimizeToTray),
+    takeEveryWitness(REHYDRATION_COMPLETE, sagaSyncOpenLinksInDefaultBrowser),
     takeEveryWitness(REHYDRATION_COMPLETE, sagaSyncPromptDownload),
     takeEveryWitness(ENABLE_AUTO_LAUNCH, sagaEnableAutoLaunch),
     takeEveryWitness(HIDE_MAIN_MENU, sagaHideMainMenu),
     takeEveryWitness(MINIMIZE_TO_TRAY, sagaMinimizeToTray),
+    takeEveryWitness(OPEN_LINKS_IN_DEFAULT_BROWSER, sagaOpenLinksInDefaultBrowser),
     takeEveryWitness(TOGGLE_PROMPT_DOWNLOAD, sagaTogglePromptDownload),
     takeEveryWitness(INCLUDE_BETA_IN_UPDATES, sagaIncludeBetaInUpdates),
     takeEveryWitness(TOGGLE_MAXIMIZE, sagaSendToggleMaximize),

@@ -5,9 +5,15 @@ import { distinctUntilChanged, map } from 'rxjs/operators';
 import { subscribeStore } from '../utils/observable';
 import { Resolvers } from '../graphql/resolvers-types.generated';
 
-import { getAppAutoLaunchEnabledStatus, getAppHideMainMenuStatus, getAppMinimizeToTrayStatus, getPromptDownloadEnabled } from './selectors';
+import {
+  getAppAutoLaunchEnabledStatus,
+  getAppHideMainMenuStatus,
+  getAppMinimizeToTrayStatus,
+  getAppOpenLinksInDefaultBrowserStatus,
+  getPromptDownloadEnabled,
+} from './selectors';
 import { getStationStatus } from '../app/selectors';
-import { enableAutoLaunch, hideMainMenu, minimizeToTray, togglePromptDownload } from './duck';
+import { enableAutoLaunch, hideMainMenu, minimizeToTray, openLinksInDefaultBrowser, togglePromptDownload } from './duck';
 
 const resolvers: Resolvers = {
   Query: {
@@ -21,6 +27,10 @@ const resolvers: Resolvers = {
     },
     minimizeToTray: (_obj, _args, context) => {
       return subscribeStore(context.store, getAppMinimizeToTrayStatus)
+        .pipe(map(Boolean), distinctUntilChanged());
+    },
+    openLinksInDefaultBrowser: (_obj, _args, context) => {
+      return subscribeStore(context.store, getAppOpenLinksInDefaultBrowserStatus)
         .pipe(map(Boolean), distinctUntilChanged());
     },
     promptDownloadEnabled: (_obj, _args, context) => {
@@ -46,6 +56,10 @@ const resolvers: Resolvers = {
     },
     setMinimizeToTray: (_obj, args, context) => {
       context.store.dispatch(minimizeToTray(args.enabled));
+      return true;
+    },
+    setOpenLinksInDefaultBrowser: (_obj, args, context) => {
+      context.store.dispatch(openLinksInDefaultBrowser(args.enabled));
       return true;
     },
     setPromptDownload: (_obj, args, context) => {

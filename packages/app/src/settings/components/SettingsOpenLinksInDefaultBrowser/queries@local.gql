@@ -1,0 +1,7 @@
+  query GetOpenLinksInDefaultBrowserStatus @live @local {
+    openLinksInDefaultBrowser
+  }
+
+  mutation EnableOpenLinksInDefaultBrowser($enabled: Boolean!) @local{
+    setOpenLinksInDefaultBrowser(enabled: $enabled)
+  }
