@@ -22,7 +22,7 @@ const styles = {
     padding: [20, 13],
     borderRadius: [0, 30, 30, 0],
     listStyleType: 'none',
-    animationName: 'slideRight',
+    animationName: '$slideRight',
     animationDuration: '.3s',
   },
   categoriesItem: {

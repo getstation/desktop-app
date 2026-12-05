@@ -2,8 +2,7 @@ import * as React from 'react';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
 import mergeRefs from 'react-merge-refs';
 import classNames from 'classnames';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../ui/injectSheet';
 import { IconSymbol } from '@getstation/theme';
 
 import { MinimalSubdockApplication } from '../SubdockItem';

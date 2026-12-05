@@ -1,7 +1,6 @@
 import Maybe from 'graphql/tsutils/Maybe';
 import * as React from 'react';
-// @ts-ignore
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export interface Classes {
   container: string,

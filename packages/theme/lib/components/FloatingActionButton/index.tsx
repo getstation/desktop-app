@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes } from '../../types';
 
 interface IProps {
@@ -12,7 +12,7 @@ interface IStateFromProps {
 }
 
 // type Props = IProps & IStateFromProps;
-type Props = IProps & WithSheet<typeof styles>;
+type Props = IProps & WithStylesProps<typeof styles>;
 
 const styles = (theme: ThemeTypes) => createStyles({
   container: {

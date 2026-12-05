@@ -1,6 +1,6 @@
 import { Icon, IconSymbol } from '../Icon';
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes } from '../../types';
 import { roundedBackground } from '../../jss';
 
@@ -107,7 +107,7 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class ServiceImpl extends React.PureComponent<Props, {}> {
   iconRef: any;

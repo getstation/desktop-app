@@ -1,13 +1,14 @@
 import { GradientType, ThemeTypes as Theme, withGradient } from '@getstation/theme';
 import * as classNames from 'classnames';
 import * as React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export interface Classes {
   container: string,
 }
 
 export interface OwnProps {
+  children?: React.ReactNode,
   className?: string,
   onMouseEnter?: React.MouseEventHandler<any>,
   onMouseLeave?: React.MouseEventHandler<any>,

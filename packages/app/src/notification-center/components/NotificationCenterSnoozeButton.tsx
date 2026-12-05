@@ -2,8 +2,7 @@ import { Switcher, ButtonIcon, IconSymbol, Size, Style } from '@getstation/theme
 import * as React from 'react';
 // @ts-ignore: no declaration file
 import ClickOutside from 'react-click-outside';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { Manager, Popper, Reference } from 'react-popper';
 import { INFINITE, SYNC_WITH_OS } from '../constants';
 import NotificationCenterSnoozePanel from './NotiticationCenterSnoozePanel';

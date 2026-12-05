@@ -4,6 +4,7 @@ import injectSheet from 'react-jss';
 import styles, { AppStorePageHeaderClasses } from './styles';
 
 export interface AppStorePageHeaderProps {
+  children?: React.ReactNode;
   classes?: AppStorePageHeaderClasses,
   title: string,
   subTitle: string,
