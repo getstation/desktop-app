@@ -14,6 +14,8 @@ export const SET_HIDE_MAIN_MENU = 'browserX/app/SET_HIDE_MAIN_MENU';
 export const HIDE_MAIN_MENU = 'browserX/app/HIDE_MAIN_MENU';
 export const SET_MINIMIZE_TO_TRAY = 'browserX/app/SET_MINIMIZE_TO_TRAY';
 export const MINIMIZE_TO_TRAY = 'browserX/app/MINIMIZE_TO_TRAY';
+export const SET_OPEN_LINKS_IN_DEFAULT_BROWSER = 'browserX/app/SET_OPEN_LINKS_IN_DEFAULT_BROWSER';
+export const OPEN_LINKS_IN_DEFAULT_BROWSER = 'browserX/app/OPEN_LINKS_IN_DEFAULT_BROWSER';
 export const INCLUDE_BETA_IN_UPDATES = 'browserX/app/INCLUDE_BETA_IN_UPDATES';
 export const SET_INCLUDES_BETA_IN_UPDATES = 'browserX/app/SET_INCLUDES_BETA_IN_UPDATES';
 export const SET_FULL_SCREEN_STATE = 'browserX/app/SET_FULL_SCREEN_STATE';
@@ -66,6 +68,14 @@ export const setMinimizeToTray = (enabled) => ({
 
 export const minimizeToTray = (enable) => ({
   type: MINIMIZE_TO_TRAY, enable
+});
+
+export const setOpenLinksInDefaultBrowser = (enabled) => ({
+  type: SET_OPEN_LINKS_IN_DEFAULT_BROWSER, enabled
+});
+
+export const openLinksInDefaultBrowser = (enable) => ({
+  type: OPEN_LINKS_IN_DEFAULT_BROWSER, enable
 });
 
 export const includeBetaInUpdates = (include = true) => ({
@@ -164,6 +174,9 @@ export default function app(state = new Map(), action) {
     case SET_MINIMIZE_TO_TRAY:
       return state.set('minimizeToTray', action.enabled);
   
+    case SET_OPEN_LINKS_IN_DEFAULT_BROWSER:
+      return state.set('openLinksInDefaultBrowser', action.enabled);
+
     case SET_INCLUDES_BETA_IN_UPDATES:
       return state.set('includesBetaInUpdates', action.included);
 

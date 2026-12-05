@@ -18,6 +18,7 @@ import SettingsOpenSourceInfo from './SettingsOpenSourceInfo';
 import SettingsUpdatesButton from './SettingsUpdatesButton/SettingsUpdatesButton';
 import SettingsHideMainMenu from './SettingsHideMainMenu/SettingsHideMainMenu';
 import SettingsMinimizeToTray from './SettingsMinimizeToTray/SettingsMinimizeToTray';
+import SettingsOpenLinksInDefaultBrowser from './SettingsOpenLinksInDefaultBrowser/SettingsOpenLinksInDefaultBrowser';
 import { isDarwin, isWindows } from '../../utils/process';
 
 export interface Classes {
@@ -84,6 +85,8 @@ class SettingsPanelGeneralImpl extends React.PureComponent<Props, {}> {
         { !isDarwin && <SettingsHideMainMenu /> }
 
         { isWindows && <SettingsMinimizeToTray /> }
+
+        <SettingsOpenLinksInDefaultBrowser />
 
         <SettingsDownloadFolder
           currentDownloadFolder={this.props.downloadFolder}
