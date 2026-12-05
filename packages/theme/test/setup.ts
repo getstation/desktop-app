@@ -20,11 +20,11 @@ const IGNORED: RegExp[] = [
  * React warns once per component about unprefixed lifecycles
  * ("componentWillMount has been renamed ... Please update the following components: A, B").
  * Tolerated, as known debt:
- *  - `TooltipImpl` (componentWillReceiveProps) and `SearchInputImpl` (componentWillMount): this package's
- *    own components. REMOVE them from this list when they are renamed to UNSAFE_* / refactored.
+ *  - none at the moment. Add the name of a component of this package here, with a comment,
+ *    only while its unprefixed lifecycle is being migrated.
  * Any other component in that warning still fails the test.
  */
-const KNOWN_LEGACY_LIFECYCLE_COMPONENTS = /^(TooltipImpl|SearchInputImpl)$/;
+const KNOWN_LEGACY_LIFECYCLE_COMPONENTS = /^$/;
 
 const isKnownLegacyLifecycleWarning = (message: string): boolean => {
   if (!/(componentWill\w+) has been renamed/.test(message)) {

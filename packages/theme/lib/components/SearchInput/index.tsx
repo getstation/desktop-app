@@ -42,17 +42,17 @@ const styles = (theme: ThemeTypes) => createStyles({
 type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class SearchInputImpl extends React.PureComponent<Props, {}> {
-  inputRef: any;
+  inputRef: React.RefObject<HTMLInputElement>;
 
   constructor(props: Props) {
     super(props);
 
-    this.inputRef = React.createRef();
+    this.inputRef = React.createRef<HTMLInputElement>();
   }
 
-  componentWillMount() {
+  componentDidMount() {
     Mousetrap.bind('mod+f', (e: any) => {
-      if (this.inputRef) {
+      if (this.inputRef.current) {
         e.preventDefault();
         this.inputRef.current.focus();
       }
@@ -83,7 +83,8 @@ class SearchInputImpl extends React.PureComponent<Props, {}> {
           placeholder={placeholder}
           value={value}
           onChange={this.handleInputChange}
-          ref={this.inputRef}
+          // `ref` would give the DebounceInput instance, `inputRef` the <input> element
+          inputRef={this.inputRef}
         />
       </div>
     );
