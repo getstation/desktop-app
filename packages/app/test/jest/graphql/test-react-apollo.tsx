@@ -8,6 +8,7 @@ import gql from 'graphql-tag';
 import * as React from 'react';
 import { createRoot, Root } from 'react-dom/client';
 import { ApolloProvider, withApollo, withMutation, withQuery } from 'react-apollo';
+import { useMutation as useMutationV3, useQuery as useQueryV3 } from '@apollo/react-hooks';
 import { ApolloProvider as ApolloHooksProvider, useQuery } from 'react-apollo-hooks';
 import { compose } from 'redux';
 
@@ -197,5 +198,40 @@ describe('react-apollo (components and HOCs used by the app)', () => {
     await mount(<Probe />, createClient({ GetStatus: { enabled: true } }));
 
     expect(container.textContent).toBe('true');
+  });
+
+  // The generated hooks (`useXxxQuery` / `useXxxMutation`) come from @apollo/react-hooks, which reads
+  // the client from the ApolloProvider of react-apollo (react-apollo-hooks has a provider of its own).
+  it('@apollo/react-hooks: useQuery reads the client of ApolloProvider (data is undefined while loading)', async () => {
+    const seen: Array<{ loading: boolean, data: any }> = [];
+    const Probe = () => {
+      const { data, loading } = useQueryV3(STATUS);
+      seen.push({ loading, data });
+      return <span>{loading ? 'loading' : String(data.enabled)}</span>;
+    };
+
+    await mount(<Probe />, createClient({ GetStatus: { enabled: true } }));
+
+    expect(seen[0]).toEqual({ loading: true, data: undefined });
+    expect(container.textContent).toBe('true');
+  });
+
+  it('@apollo/react-hooks: useMutation returns a [mutate, result] tuple', async () => {
+    let mutate: any;
+    const Probe = () => {
+      const tuple = useMutationV3(SET_STATUS);
+      expect(Array.isArray(tuple)).toBe(true);
+      [mutate] = tuple;
+      return null;
+    };
+    await mount(<Probe />, createClient({ SetStatus: { setEnabled: true } }));
+
+    let result: any;
+    await act(async () => {
+      result = await mutate({ variables: { enabled: false } });
+    });
+
+    expect(operations).toContainEqual({ operationName: 'SetStatus', variables: { enabled: false } });
+    expect(result.data).toEqual({ setEnabled: true });
   });
 });

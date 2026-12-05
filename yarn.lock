@@ -3015,57 +3015,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/cli@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/cli@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/core": "npm:1.3.1"
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    "@types/babylon": "npm:6.16.5"
-    "@types/is-glob": "npm:4.0.1"
-    "@types/mkdirp": "npm:0.5.2"
-    "@types/prettier": "npm:1.16.4"
-    "@types/valid-url": "npm:1.0.2"
-    babel-types: "npm:7.0.0-beta.3"
-    babylon: "npm:7.0.0-beta.47"
-    chalk: "npm:2.4.2"
-    change-case: "npm:3.1.0"
-    chokidar: "npm:3.0.1"
-    commander: "npm:2.20.0"
-    common-tags: "npm:1.8.0"
-    detect-indent: "npm:6.0.0"
-    glob: "npm:7.1.4"
-    graphql-config: "npm:2.2.1"
-    graphql-import: "npm:0.7.1"
-    graphql-tag-pluck: "npm:0.8.2"
-    graphql-toolkit: "npm:0.2.14"
-    graphql-tools: "npm:4.0.5"
-    indent-string: "npm:4.0.0"
-    inquirer: "npm:6.3.1"
-    is-glob: "npm:4.0.1"
-    is-valid-path: "npm:0.1.1"
-    js-yaml: "npm:3.13.1"
-    json-to-pretty-yaml: "npm:1.2.2"
-    listr: "npm:0.14.3"
-    listr-update-renderer: "npm:0.5.0"
-    log-symbols: "npm:3.0.0"
-    log-update: "npm:3.2.0"
-    mkdirp: "npm:0.5.1"
-    prettier: "npm:1.18.2"
-    request: "npm:2.88.0"
-    ts-log: "npm:2.1.4"
-    tslib: "npm:1.10.0"
-    valid-url: "npm:1.0.9"
-  peerDependencies:
-    graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  bin:
-    gql-gen: dist/commonjs/cli.js
-    graphql-code-generator: dist/commonjs/cli.js
-    graphql-codegen: dist/commonjs/cli.js
-  checksum: 10c0/ee53a22536b5a5cc300b51c5bc307ba80ed76dff8462dcd4d1cd560aeec8c6604d8bc0aa254a928fbf76d2246ac0f6e8215c12a3cb9e2ad44840a08304aad217
-  languageName: node
-  linkType: hard
-
 "@graphql-codegen/cli@npm:1.8.3":
   version: 1.8.3
   resolution: "@graphql-codegen/cli@npm:1.8.3"
@@ -3123,19 +3072,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/core@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/core@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    graphql-toolkit: "npm:0.2.14"
-    tslib: "npm:1.10.0"
-  peerDependencies:
-    graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  checksum: 10c0/1302602dd6e89acb51d53dcf14300bea82cc855e2c82d081d1f5b5472398fbc976b1175085c2bca2416c99521f014807c47e0437bd7c460d523815acd3df3211
-  languageName: node
-  linkType: hard
-
 "@graphql-codegen/core@npm:1.8.3":
   version: 1.8.3
   resolution: "@graphql-codegen/core@npm:1.8.3"
@@ -3188,20 +3124,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/plugin-helpers@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/plugin-helpers@npm:1.3.1"
-  dependencies:
-    change-case: "npm:3.1.0"
-    common-tags: "npm:1.8.0"
-    import-from: "npm:3.0.0"
-    tslib: "npm:1.10.0"
-  peerDependencies:
-    graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  checksum: 10c0/4a70f5f1eae49871bce516dfde7f2ecd6df30178105688559ea186b9a5ed8d4c40eb1ba149245dd1e8b36746025e29c47b821c21508b91ad4ce5eb0b8d937117
-  languageName: node
-  linkType: hard
-
 "@graphql-codegen/plugin-helpers@npm:1.8.3":
   version: 1.8.3
   resolution: "@graphql-codegen/plugin-helpers@npm:1.8.3"
@@ -3246,18 +3168,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@graphql-codegen/typescript-operations@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/typescript-operations@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    "@graphql-codegen/typescript": "npm:1.3.1"
-    "@graphql-codegen/visitor-plugin-common": "npm:1.3.1"
-    tslib: "npm:1.10.0"
-  checksum: 10c0/1ebc14860ee574c983be0278b552b2fc02618131b00efdbaf33c21905928dc0d4f2842bb21d6d085a704b9a7f464cbd597095ba560d4e1e9a3c8d8fd040c4f9e
-  languageName: node
-  linkType: hard
-
 "@graphql-codegen/typescript-operations@npm:1.8.3":
   version: 1.8.3
   resolution: "@graphql-codegen/typescript-operations@npm:1.8.3"
@@ -3267,19 +3177,6 @@ __metadata:
     "@graphql-codegen/visitor-plugin-common": "npm:1.8.3"
     tslib: "npm:1.10.0"
   checksum: 10c0/b2d99be48f00056000a4aedde93e5d906c43fe47503e382770be065c04c3eafcd94e0ffdfd9a9e863ddd3ee7ddaff630100293740b49d1a97933740e918a0086
-  languageName: node
-  linkType: hard
-
-"@graphql-codegen/typescript-react-apollo@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/typescript-react-apollo@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    "@graphql-codegen/visitor-plugin-common": "npm:1.3.1"
-    tslib: "npm:1.10.0"
-  peerDependencies:
-    graphql-tag: ^2.0.0
-  checksum: 10c0/06c3de12e2b918af194705216e28100aa1a8a764e524ecf81c7ae0db31b99360b5b9116f50471be40b41a4fc45edeae741d19a9e18315b7fc1d256276f20c30e
   languageName: node
   linkType: hard
 
@@ -3304,17 +3201,6 @@ __metadata:
     "@graphql-codegen/visitor-plugin-common": "npm:1.0.6"
     tslib: "npm:1.9.3"
   checksum: 10c0/9e2ef3861b9673225f40a8d74d73392c245f08b33e2438d824453428eacf72b57608b75c1aa25927aec84d598ae6edbcc6b7ff219475bcd32073095629201786
-  languageName: node
-  linkType: hard
-
-"@graphql-codegen/typescript@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/typescript@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    "@graphql-codegen/visitor-plugin-common": "npm:1.3.1"
-    tslib: "npm:1.10.0"
-  checksum: 10c0/49df8b22a797a18d246da1a142735ccbbe8eb0f7e208e833373dc2b413637d8a3d2f0fe533dea59fe8bd195b907376ca43d2f02e3d409082f9f770af78ee3caa
   languageName: node
   linkType: hard
 
@@ -3364,21 +3250,6 @@ __metadata:
   peerDependencies:
     graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0
   checksum: 10c0/e1d2a8c25d75120a13286ebfd4fe22983736497ede677308fd9258d61d5dfb53e5d19130e009a92d7d1848b2fa41a9119dd35d83fd42b979b4d4f0c5853cbb30
-  languageName: node
-  linkType: hard
-
-"@graphql-codegen/visitor-plugin-common@npm:1.3.1":
-  version: 1.3.1
-  resolution: "@graphql-codegen/visitor-plugin-common@npm:1.3.1"
-  dependencies:
-    "@graphql-codegen/plugin-helpers": "npm:1.3.1"
-    auto-bind: "npm:2.0.0"
-    dependency-graph: "npm:0.8.0"
-    graphql-tag: "npm:2.10.1"
-    tslib: "npm:1.10.0"
-  peerDependencies:
-    graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  checksum: 10c0/dfd6e27be58625f454efb004ef8f8ae5a25aecae16b7769addcd51392ead5cc0d2b06678663fa211b0da51027c81c8d82537ae5cb889a41f172b0a50c7591800
   languageName: node
   linkType: hard
 
@@ -6408,13 +6279,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@types/babel-types@npm:*":
-  version: 7.0.16
-  resolution: "@types/babel-types@npm:7.0.16"
-  checksum: 10c0/76ed807d015acab692dca5b922418226e965f027cd054c3f8c0cc3a6931651f622cb978711b3fc71b033790b21af0aa925ba1ecb5836b45613864bdfbd90d3ae
-  languageName: node
-  linkType: hard
-
 "@types/babel__core@npm:^7.0.0, @types/babel__core@npm:^7.1.7":
   version: 7.20.5
   resolution: "@types/babel__core@npm:7.20.5"
@@ -6453,15 +6317,6 @@ __metadata:
   dependencies:
     "@babel/types": "npm:^7.28.2"
   checksum: 10c0/b52d7d4e8fc6a9018fe7361c4062c1c190f5778cf2466817cb9ed19d69fbbb54f9a85ffedeb748ed8062d2cf7d4cc088ee739848f47c57740de1c48cbf0d0994
-  languageName: node
-  linkType: hard
-
-"@types/babylon@npm:6.16.5":
-  version: 6.16.5
-  resolution: "@types/babylon@npm:6.16.5"
-  dependencies:
-    "@types/babel-types": "npm:*"
-  checksum: 10c0/a56538ee371c89cb687216f335ceb497eff16555a4a8c1a73580e0d516aa1e2cc90da00fc41f6c350c5028659e197b0c073c8d41cab3445b84100619d650c1de
   languageName: node
   linkType: hard
 
@@ -7033,13 +6888,6 @@ __metadata:
   version: 0.0.27
   resolution: "@types/pluralize@npm:0.0.27"
   checksum: 10c0/69ecf72882a2981da1dd8983c1f2686ad2fc963088b9863c05768b3c25cbd3c3a9cc142c576f0021a5c183510a67367af0e54507c8f49f2b5d5783bd7f769a06
-  languageName: node
-  linkType: hard
-
-"@types/prettier@npm:1.16.4":
-  version: 1.16.4
-  resolution: "@types/prettier@npm:1.16.4"
-  checksum: 10c0/994aa644ace266e49defb2511297742327c88d0ee654a296d1482e8c7fa183ccedf48c55a5a709c352eb9a36e263591f6d02b2ccb0a6b61220e7c14544766733
   languageName: node
   linkType: hard
 
@@ -8038,16 +7886,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"aggregate-error@npm:2.2.0":
-  version: 2.2.0
-  resolution: "aggregate-error@npm:2.2.0"
-  dependencies:
-    clean-stack: "npm:^2.0.0"
-    indent-string: "npm:^3.0.0"
-  checksum: 10c0/ec73463830854ecd6ad3912a7d15f6851adde36fffb5bc2833bf4c6fac20d199545187fdec9a0a31b956b69bfbb8aeaec273a1ad446c9604dcfc127c27709c10
-  languageName: node
-  linkType: hard
-
 "aggregate-error@npm:3.0.1":
   version: 3.0.1
   resolution: "aggregate-error@npm:3.0.1"
@@ -8313,7 +8151,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"anymatch@npm:^3.0.0, anymatch@npm:^3.0.1, anymatch@npm:^3.0.3, anymatch@npm:~3.1.1, anymatch@npm:~3.1.2":
+"anymatch@npm:^3.0.0, anymatch@npm:^3.0.3, anymatch@npm:~3.1.1, anymatch@npm:~3.1.2":
   version: 3.1.3
   resolution: "anymatch@npm:3.1.3"
   dependencies:
@@ -9004,7 +8842,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"async-each@npm:^1.0.1, async-each@npm:^1.0.3":
+"async-each@npm:^1.0.1":
   version: 1.0.6
   resolution: "async-each@npm:1.0.6"
   checksum: 10c0/d4e45e8f077e20e015952c065ceae75f82b30ee2d4a8e56a5c454ae44331aaa009d8c94fe043ba254c177bffae9f6ebeefebb7daf9f7ce4d27fac0274dc328ae
@@ -9076,13 +8914,6 @@ __metadata:
   version: 0.4.0
   resolution: "asynckit@npm:0.4.0"
   checksum: 10c0/d73e2ddf20c4eb9337e1b3df1a0f6159481050a5de457c55b14ea2e5cb6d90bb69e004c9af54737a5ee0917fcf2c9e25de67777bbe58261847846066ba75bc9d
-  languageName: node
-  linkType: hard
-
-"asyncro@npm:^3.0.0":
-  version: 3.0.0
-  resolution: "asyncro@npm:3.0.0"
-  checksum: 10c0/ee2527b73c35c8eacf1bfeac38a1579c01151988b33b51a94ac6ccf59a792e9a3052eeab3d5baecbb93e37ca9e3e4f61960bcdca6a9993f0399211112737e981
   languageName: node
   linkType: hard
 
@@ -10078,15 +9909,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"babylon@npm:7.0.0-beta.47":
-  version: 7.0.0-beta.47
-  resolution: "babylon@npm:7.0.0-beta.47"
-  bin:
-    babylon: ./bin/babylon.js
-  checksum: 10c0/04d46b7cdbb4a7a7c538ca67ea12965ce11d02f1f2e006c73604bbcd569383e466a7792df17c02bab6e32c803787b3dc0de351056004efe651863a162a95b8aa
-  languageName: node
-  linkType: hard
-
 "babylon@npm:^6.18.0":
   version: 6.18.0
   resolution: "babylon@npm:6.18.0"
@@ -10395,7 +10217,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"braces@npm:^3.0.2, braces@npm:^3.0.3, braces@npm:~3.0.2":
+"braces@npm:^3.0.3, braces@npm:~3.0.2":
   version: 3.0.3
   resolution: "braces@npm:3.0.3"
   dependencies:
@@ -11256,26 +11078,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"chokidar@npm:3.0.1":
-  version: 3.0.1
-  resolution: "chokidar@npm:3.0.1"
-  dependencies:
-    anymatch: "npm:^3.0.1"
-    async-each: "npm:^1.0.3"
-    braces: "npm:^3.0.2"
-    fsevents: "npm:^2.0.6"
-    glob-parent: "npm:^5.0.0"
-    is-binary-path: "npm:^2.1.0"
-    is-glob: "npm:^4.0.1"
-    normalize-path: "npm:^3.0.0"
-    readdirp: "npm:^3.0.2"
-  dependenciesMeta:
-    fsevents:
-      optional: true
-  checksum: 10c0/ac495f1e03268b8ce22dce17b62f150141b827976983a6e573daf29428b12135a70b3f0dc0e24e5b801a220e822169eae0b90c3724c00697f40ccde84460ca78
-  languageName: node
-  linkType: hard
-
 "chokidar@npm:3.3.0":
   version: 3.3.0
   resolution: "chokidar@npm:3.3.0"
@@ -11812,13 +11614,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"commander@npm:2.20.0":
-  version: 2.20.0
-  resolution: "commander@npm:2.20.0"
-  checksum: 10c0/c037420cdf8c8bbadf37749fe129298eda5b5c004e81805057d87ff508f9dbfb680d30aebe1bbcdfc54b579eaf6182dd90077e506add74d6b26ef52c7e22d41d
-  languageName: node
-  linkType: hard
-
 "commander@npm:4.0.0":
   version: 4.0.0
   resolution: "commander@npm:4.0.0"
@@ -12346,16 +12141,6 @@ __metadata:
     cross-env: src/bin/cross-env.js
     cross-env-shell: src/bin/cross-env-shell.js
   checksum: 10c0/0d176b91c730abb08589431970a59771148f8fbf338959f5e3aa71b866d38ba390fc67f5330306d0a37d7cb74675224d0f23086f291661b944abbf5a00bd7080
-  languageName: node
-  linkType: hard
-
-"cross-fetch@npm:2.2.2":
-  version: 2.2.2
-  resolution: "cross-fetch@npm:2.2.2"
-  dependencies:
-    node-fetch: "npm:2.1.2"
-    whatwg-fetch: "npm:2.0.4"
-  checksum: 10c0/9f60187d456aca3ed002e59493bcec983beacf3abc08ba5613d065711734121d65ffb4bfa98fb3ec8422680122d728c543d6bca220131d7ae21491c4be439955
   languageName: node
   linkType: hard
 
@@ -13653,13 +13438,6 @@ __metadata:
   version: 1.1.9
   resolution: "deep-object-diff@npm:1.1.9"
   checksum: 10c0/12cfd1b000d16c9192fc649923c972f8aac2ddca4f71a292f8f2c1e2d5cf3c9c16c85e73ab3e7d8a89a5ec6918d6460677d0b05bd160f7bd50bb4816d496dc24
-  languageName: node
-  linkType: hard
-
-"deepmerge@npm:3.2.0":
-  version: 3.2.0
-  resolution: "deepmerge@npm:3.2.0"
-  checksum: 10c0/c37f521eb4753e4a30d6971eac396ea02aa573cce2ec307c99906beb05bd69fdd5dd4cdd2a6087f99f5db2ac6c5ed6315f0a9ccdef03ac864d1f6995efebfebd
   languageName: node
   linkType: hard
 
@@ -16962,7 +16740,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fsevents@npm:^2.0.6, fsevents@npm:^2.1.2, fsevents@npm:~2.3.2":
+"fsevents@npm:^2.1.2, fsevents@npm:~2.3.2":
   version: 2.3.3
   resolution: "fsevents@npm:2.3.3"
   dependencies:
@@ -16992,7 +16770,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"fsevents@patch:fsevents@npm%3A^2.0.6#optional!builtin<compat/fsevents>, fsevents@patch:fsevents@npm%3A^2.1.2#optional!builtin<compat/fsevents>, fsevents@patch:fsevents@npm%3A~2.3.2#optional!builtin<compat/fsevents>":
+"fsevents@patch:fsevents@npm%3A^2.1.2#optional!builtin<compat/fsevents>, fsevents@patch:fsevents@npm%3A~2.3.2#optional!builtin<compat/fsevents>":
   version: 2.3.3
   resolution: "fsevents@patch:fsevents@npm%3A2.3.3#optional!builtin<compat/fsevents>::version=2.3.3&hash=df0bf1"
   dependencies:
@@ -17304,7 +17082,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"glob-parent@npm:^5.0.0, glob-parent@npm:^5.1.2, glob-parent@npm:~5.1.0, glob-parent@npm:~5.1.2":
+"glob-parent@npm:^5.1.2, glob-parent@npm:~5.1.0, glob-parent@npm:~5.1.2":
   version: 5.1.2
   resolution: "glob-parent@npm:5.1.2"
   dependencies:
@@ -17317,20 +17095,6 @@ __metadata:
   version: 0.3.0
   resolution: "glob-to-regexp@npm:0.3.0"
   checksum: 10c0/f7e8091288d88b397b715281560d86ba4998246c300cb0d51db483db0a4c68cb48b489af8da9c03262745e8aa5337ba596d82dee61ff9467c5d7c27d70b676aa
-  languageName: node
-  linkType: hard
-
-"glob@npm:7.1.4":
-  version: 7.1.4
-  resolution: "glob@npm:7.1.4"
-  dependencies:
-    fs.realpath: "npm:^1.0.0"
-    inflight: "npm:^1.0.4"
-    inherits: "npm:2"
-    minimatch: "npm:^3.0.4"
-    once: "npm:^1.3.0"
-    path-is-absolute: "npm:^1.0.0"
-  checksum: 10c0/7f6fcbf600eb2298cce34c65f6d8bbe6933ddd4f88aa5b38a9c6feec82b615bb33b63b120725303e89c4b50284413c21d2ff883414717a5c7d0c9f7cd7a0e5fe
   languageName: node
   linkType: hard
 
@@ -17740,21 +17504,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql-config@npm:2.2.1":
-  version: 2.2.1
-  resolution: "graphql-config@npm:2.2.1"
-  dependencies:
-    graphql-import: "npm:^0.7.1"
-    graphql-request: "npm:^1.5.0"
-    js-yaml: "npm:^3.10.0"
-    lodash: "npm:^4.17.4"
-    minimatch: "npm:^3.0.4"
-  peerDependencies:
-    graphql: ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  checksum: 10c0/d7c2af19060981d7d1cb75986e1bfc416111b105c781303146f870ac4e06d61013e2399bba151edda8c695199a05c74bf56d64b5e1aeb216ca5b5c0bb35bd34e
-  languageName: node
-  linkType: hard
-
 "graphql-config@npm:3.0.0-alpha.14":
   version: 3.0.0-alpha.14
   resolution: "graphql-config@npm:3.0.0-alpha.14"
@@ -17804,15 +17553,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"graphql-request@npm:^1.5.0":
-  version: 1.8.2
-  resolution: "graphql-request@npm:1.8.2"
-  dependencies:
-    cross-fetch: "npm:2.2.2"
-  checksum: 10c0/4d7ce7d49a261fb56dcdf235732e89caf48d160200efa6f1a983ca9bc6df0a947e09a6bb768c4b37133e2cf1c833e5ce1cbe17b4662335e00cbca8636aae6374
-  languageName: node
-  linkType: hard
-
 "graphql-subscriptions@npm:^1.1.0":
   version: 1.2.1
   resolution: "graphql-subscriptions@npm:1.2.1"
@@ -17821,31 +17561,6 @@ __metadata:
   peerDependencies:
     graphql: ^0.10.5 || ^0.11.3 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0
   checksum: 10c0/a45badf13fb4174f1f194c9f8b2c46b55a4dc91460ee6c70a4a941b3249feb47aa452ddb510c87d67ea85ac6d3deae36f00db0e1871cdd507e2dc1ac74a98f91
-  languageName: node
-  linkType: hard
-
-"graphql-tag-pluck@npm:0.8.1":
-  version: 0.8.1
-  resolution: "graphql-tag-pluck@npm:0.8.1"
-  dependencies:
-    "@babel/parser": "npm:^7.4.4"
-    "@babel/traverse": "npm:^7.4.4"
-    "@babel/types": "npm:^7.4.4"
-    source-map-support: "npm:^0.5.12"
-    typescript: "npm:^3.4.5"
-  checksum: 10c0/816a07b4a1e3a94e9dd64e8c927afa91c24bd2df26e381c5160b5c7329682e4be40b6aa04892b556c662f076f9c165397ddbf122e7cf17d963067ece0fcaf2d5
-  languageName: node
-  linkType: hard
-
-"graphql-tag-pluck@npm:0.8.2":
-  version: 0.8.2
-  resolution: "graphql-tag-pluck@npm:0.8.2"
-  dependencies:
-    "@babel/parser": "npm:^7.4.4"
-    "@babel/traverse": "npm:^7.4.4"
-    "@babel/types": "npm:^7.4.4"
-    source-map-support: "npm:^0.5.12"
-  checksum: 10c0/ada0041c72d9841b9ec557bec0a9d7cb5dfde2fd8f3fb7dec05d30dbce76890ce53048c505b67d383bcf12b0ff121e92188b956cf7eefb4e783041cabee306d4
   languageName: node
   linkType: hard
 
@@ -17890,59 +17605,6 @@ __metadata:
   peerDependencies:
     graphql: ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0 || ^15.0.0 || ^16.0.0 || ^17.0.0
   checksum: 10c0/c5b973b6b0477d3f734a0df7ebea2061790e268774d7fea310fde64820c1686c3b43f3e7262e4224d689917f42ae8e84c67f32772c003c308d38896ed960c5ec
-  languageName: node
-  linkType: hard
-
-"graphql-toolkit@npm:0.2.14":
-  version: 0.2.14
-  resolution: "graphql-toolkit@npm:0.2.14"
-  dependencies:
-    aggregate-error: "npm:2.2.0"
-    asyncro: "npm:^3.0.0"
-    deepmerge: "npm:3.2.0"
-    glob: "npm:7.1.4"
-    graphql-import: "npm:0.7.1"
-    graphql-tag-pluck: "npm:0.8.1"
-    graphql-tools: "npm:4.0.4"
-    is-glob: "npm:4.0.1"
-    is-valid-path: "npm:0.1.1"
-    lodash: "npm:4.17.11"
-    request: "npm:2.88.0"
-    tslib: "npm:^1.9.3"
-    valid-url: "npm:1.0.9"
-  peerDependencies:
-    graphql: ^0.8.0 || ^0.9.0 || ^0.10.0 || ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-  checksum: 10c0/d260166af843b036b3a6ece818d3641737541be0f0f3e1946df2a29da8d838dd52da1c5ca0f9139ba1d465c02f8ee8e710cb0f4c0cc10f3c246d1e28ad45253f
-  languageName: node
-  linkType: hard
-
-"graphql-tools@npm:4.0.4":
-  version: 4.0.4
-  resolution: "graphql-tools@npm:4.0.4"
-  dependencies:
-    apollo-link: "npm:^1.2.3"
-    apollo-utilities: "npm:^1.0.1"
-    deprecated-decorator: "npm:^0.1.6"
-    iterall: "npm:^1.1.3"
-    uuid: "npm:^3.1.0"
-  peerDependencies:
-    graphql: ^0.13.0 || ^14.0.0
-  checksum: 10c0/dd4e39b1d03f613ef484ef9a0a346d2bfd5cdc2b6d84ce54b625e0880f9d0540fc38c0a0343e5d5a9b707382d65e8a17f20f230c489b954b00db7d4425a775c6
-  languageName: node
-  linkType: hard
-
-"graphql-tools@npm:4.0.5":
-  version: 4.0.5
-  resolution: "graphql-tools@npm:4.0.5"
-  dependencies:
-    apollo-link: "npm:^1.2.3"
-    apollo-utilities: "npm:^1.0.1"
-    deprecated-decorator: "npm:^0.1.6"
-    iterall: "npm:^1.1.3"
-    uuid: "npm:^3.1.0"
-  peerDependencies:
-    graphql: ^0.13.0 || ^14.0.0
-  checksum: 10c0/18412ecf64001f218d1977c5885286c0c4a8b4e32bb3659571287acdb5fab543f56b3256c3be4e9e8d72c795ec1a6825af1132d71820d0b79d4af502fcaff6b7
   languageName: node
   linkType: hard
 
@@ -19022,27 +18684,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"inquirer@npm:6.3.1":
-  version: 6.3.1
-  resolution: "inquirer@npm:6.3.1"
-  dependencies:
-    ansi-escapes: "npm:^3.2.0"
-    chalk: "npm:^2.4.2"
-    cli-cursor: "npm:^2.1.0"
-    cli-width: "npm:^2.0.0"
-    external-editor: "npm:^3.0.3"
-    figures: "npm:^2.0.0"
-    lodash: "npm:^4.17.11"
-    mute-stream: "npm:0.0.7"
-    run-async: "npm:^2.2.0"
-    rxjs: "npm:^6.4.0"
-    string-width: "npm:^2.1.0"
-    strip-ansi: "npm:^5.1.0"
-    through: "npm:^2.3.6"
-  checksum: 10c0/42b53a166cb9c608cd694bf1734c03fd8ee1f6c69318cc8c2cf4fd23d9ad7085d2ef1669f25a8939e5c67dc7728e61573928afc5b0ccd21bc1538c5410b03405
-  languageName: node
-  linkType: hard
-
 "inquirer@npm:6.5.0":
   version: 6.5.0
   resolution: "inquirer@npm:6.5.0"
@@ -19382,7 +19023,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"is-binary-path@npm:^2.1.0, is-binary-path@npm:~2.1.0":
+"is-binary-path@npm:~2.1.0":
   version: 2.1.0
   resolution: "is-binary-path@npm:2.1.0"
   dependencies:
@@ -21364,19 +21005,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"js-yaml@npm:3.13.1":
-  version: 3.13.1
-  resolution: "js-yaml@npm:3.13.1"
-  dependencies:
-    argparse: "npm:^1.0.7"
-    esprima: "npm:^4.0.0"
-  bin:
-    js-yaml: bin/js-yaml.js
-  checksum: 10c0/6a4f78b998d2eb58964cc5e051c031865bf292dc3c156a8057cf468d9e60a8739f4e8f607a267e97f09eb8d08263b8262df57eddb16b920ec5a04a259c3b4960
-  languageName: node
-  linkType: hard
-
-"js-yaml@npm:^3.10.0, js-yaml@npm:^3.13.1, js-yaml@npm:^3.9.1":
+"js-yaml@npm:^3.13.1, js-yaml@npm:^3.9.1":
   version: 3.15.2
   resolution: "js-yaml@npm:3.15.2"
   dependencies:
@@ -22601,13 +22230,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"lodash@npm:4.17.11":
-  version: 4.17.11
-  resolution: "lodash@npm:4.17.11"
-  checksum: 10c0/38d4510a3b9ebacd640480a2775ee4b9894ec82c20dd903930aa6613b8d888c245e996458d3cf917a8ef3928fb98c9159a4a003dba5d64a0185c96db1db74750
-  languageName: node
-  linkType: hard
-
 "lodash@npm:4.17.15":
   version: 4.17.15
   resolution: "lodash@npm:4.17.15"
@@ -22663,17 +22285,6 @@ __metadata:
     chalk: "npm:^4.1.0"
     is-unicode-supported: "npm:^0.1.0"
   checksum: 10c0/67f445a9ffa76db1989d0fa98586e5bc2fd5247260dafb8ad93d9f0ccd5896d53fb830b0e54dade5ad838b9de2006c826831a3c528913093af20dff8bd24aca6
-  languageName: node
-  linkType: hard
-
-"log-update@npm:3.2.0":
-  version: 3.2.0
-  resolution: "log-update@npm:3.2.0"
-  dependencies:
-    ansi-escapes: "npm:^3.2.0"
-    cli-cursor: "npm:^2.1.0"
-    wrap-ansi: "npm:^5.0.0"
-  checksum: 10c0/25d0c25860c6baa7cfca04d85681f8de4c4315d03e59edd26926d09b07116baf44b424077a3ea874609e6c887e7d40647bccf2b0c49fa72122dc8aff13cf5d21
   languageName: node
   linkType: hard
 
@@ -24050,13 +23661,6 @@ __metadata:
     object.entries: "npm:^1.1.9"
     semver: "npm:^6.3.1"
   checksum: 10c0/5278fab18e8c97f45275c51819c3078ca9488361e875bc01b680776a339d2fee1ca9c6fcfb972df14945a1b184cc9924a1d9ba87e90f6cb3422c7f5b6900f4bc
-  languageName: node
-  linkType: hard
-
-"node-fetch@npm:2.1.2":
-  version: 2.1.2
-  resolution: "node-fetch@npm:2.1.2"
-  checksum: 10c0/5f5694c8c752f6b6e5471e9af658f22cf2bf3722398acec2604fbc215af9efefff162147270d613689b2c85e970e4bdb87a8a6dd2a2e4f710d358a611b856a15
   languageName: node
   linkType: hard
 
@@ -27391,15 +26995,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"readdirp@npm:^3.0.2, readdirp@npm:~3.6.0":
-  version: 3.6.0
-  resolution: "readdirp@npm:3.6.0"
-  dependencies:
-    picomatch: "npm:^2.2.1"
-  checksum: 10c0/6fa848cf63d1b82ab4e985f4cf72bd55b7dcfd8e0a376905804e48c3634b7e749170940ba77b32804d5fe93b3cc521aa95a8d7e7d725f830da6d93f3669ce66b
-  languageName: node
-  linkType: hard
-
 "readdirp@npm:^4.0.1":
   version: 4.1.2
   resolution: "readdirp@npm:4.1.2"
@@ -27420,6 +27015,15 @@ __metadata:
   dependencies:
     picomatch: "npm:^2.0.4"
   checksum: 10c0/249d49fc31132bb2cd8fe37aceeab3ca4995e2d548effe0af69d0d55593d38c6f83f6e0c9606e4d0acdba9bfc64245fe45265128170ad4545a7a4efffbd330c2
+  languageName: node
+  linkType: hard
+
+"readdirp@npm:~3.6.0":
+  version: 3.6.0
+  resolution: "readdirp@npm:3.6.0"
+  dependencies:
+    picomatch: "npm:^2.2.1"
+  checksum: 10c0/6fa848cf63d1b82ab4e985f4cf72bd55b7dcfd8e0a376905804e48c3634b7e749170940ba77b32804d5fe93b3cc521aa95a8d7e7d725f830da6d93f3669ce66b
   languageName: node
   linkType: hard
 
@@ -29891,6 +29495,10 @@ __metadata:
   resolution: "station-desktop-app@workspace:packages/app"
   dependencies:
     1password-node: "npm:^3.0.0"
+    "@apollo/react-common": "npm:^3.1.4"
+    "@apollo/react-components": "npm:^3.1.5"
+    "@apollo/react-hoc": "npm:^3.1.5"
+    "@apollo/react-hooks": "npm:^3.1.5"
     "@babel/core": "npm:^7.7.7"
     "@babel/plugin-proposal-class-properties": "npm:^7.4.0"
     "@babel/plugin-proposal-decorators": "npm:^7.4.4"
@@ -29910,11 +29518,11 @@ __metadata:
     "@getstation/sdk": "workspace:*"
     "@getstation/slack": "npm:^13.0.0"
     "@getstation/theme": "workspace:*"
-    "@graphql-codegen/cli": "npm:1.3.1"
-    "@graphql-codegen/typescript": "npm:1.3.1"
+    "@graphql-codegen/cli": "npm:1.8.3"
+    "@graphql-codegen/typescript": "npm:1.8.3"
     "@graphql-codegen/typescript-document-nodes": "npm:^1.8.3"
-    "@graphql-codegen/typescript-operations": "npm:1.3.1"
-    "@graphql-codegen/typescript-react-apollo": "npm:1.3.1"
+    "@graphql-codegen/typescript-operations": "npm:1.8.3"
+    "@graphql-codegen/typescript-react-apollo": "npm:1.8.3"
     "@jest-runner/electron": "npm:^3.0.1"
     "@mapbox/node-pre-gyp": "npm:1.0.10"
     "@storybook/addon-actions": "npm:4"
@@ -32103,16 +31711,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"typescript@npm:^3.4.5":
-  version: 3.9.10
-  resolution: "typescript@npm:3.9.10"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/863cc06070fa18a0f9c6a83265fb4922a8b51bf6f2c6760fb0b73865305ce617ea4bc6477381f9f4b7c3a8cb4a455b054f5469e6e41307733fe6a2bd9aae82f8
-  languageName: node
-  linkType: hard
-
 "typescript@npm:^5.9.3":
   version: 5.9.3
   resolution: "typescript@npm:5.9.3"
@@ -32130,16 +31728,6 @@ __metadata:
     tsc: bin/tsc
     tsserver: bin/tsserver
   checksum: 10c0/1d420c39e74774f5eb18400e7bf43ff31cb19e0c76afbea4d600dd7a38000bcec387db815c3f08d43871f34cb8b1e6c87b224a141f3d057accec77a11174cffb
-  languageName: node
-  linkType: hard
-
-"typescript@patch:typescript@npm%3A^3.4.5#optional!builtin<compat/typescript>":
-  version: 3.9.10
-  resolution: "typescript@patch:typescript@npm%3A3.9.10#optional!builtin<compat/typescript>::version=3.9.10&hash=3bd3d3"
-  bin:
-    tsc: bin/tsc
-    tsserver: bin/tsserver
-  checksum: 10c0/9041fb3886e7d6a560f985227b8c941d17a750f2edccb5f9b3a15a2480574654d9be803ad4a14aabcc2f2553c4d272a25fd698a7c42692f03f66b009fb46883c
   languageName: node
   linkType: hard
 
@@ -33280,13 +32868,6 @@ __metadata:
   dependencies:
     iconv-lite: "npm:0.4.24"
   checksum: 10c0/79d9f276234fd06bb27de4c1f9137a0471bfa578efaec0474ab46b6d64bf30bb14492e6f88eff0e6794bdd6fa48b44f4d7a2e9c41424a837a63bba9626e35c62
-  languageName: node
-  linkType: hard
-
-"whatwg-fetch@npm:2.0.4":
-  version: 2.0.4
-  resolution: "whatwg-fetch@npm:2.0.4"
-  checksum: 10c0/bf2bc1617218c63f2be86edefb95ac5e7f967ae402e468ed550729436369725c3b03a5d1110f62ea789b6f7f399969b1ef720b0bb04e8947fdf94eab7ffac829
   languageName: node
   linkType: hard
 

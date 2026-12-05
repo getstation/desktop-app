@@ -1,5 +1,5 @@
 import * as React from 'react';
-import * as ReactApolloHooks from 'react-apollo-hooks';
+import { MutationFunction } from '@apollo/react-common';
 import { CSSTransition, TransitionGroup } from 'react-transition-group';
 import injectSheet from '../../../ui/injectSheet';
 import * as classNames from 'classnames';
@@ -27,11 +27,11 @@ import FavoriteItem from './FavoriteItem';
 // PROPS
 
 export interface RawFavoriteActions {
-  onSelect: ReactApolloHooks.MutationFn<SelectFavoriteMutation, SelectFavoriteMutationVariables>,
-  onClose: ReactApolloHooks.MutationFn<CloseFavoriteMutation, CloseFavoriteMutationVariables>,
-  onClickFavorite: ReactApolloHooks.MutationFn<UnpinFavoriteMutation, UnpinFavoriteMutationVariables>,
+  onSelect: MutationFunction<SelectFavoriteMutation, SelectFavoriteMutationVariables>,
+  onClose: MutationFunction<CloseFavoriteMutation, CloseFavoriteMutationVariables>,
+  onClickFavorite: MutationFunction<UnpinFavoriteMutation, UnpinFavoriteMutationVariables>,
   onClickAttach: SubdockActionsProps['onAttachTab'],
-  onClickDetach: ReactApolloHooks.MutationFn<DetachFavoriteMutation, DetachFavoriteMutationVariables>,
+  onClickDetach: MutationFunction<DetachFavoriteMutation, DetachFavoriteMutationVariables>,
 }
 
 export type OwnProps = SubdockActionsProps & {
@@ -110,13 +110,19 @@ const Favorites = ({
 /**
  * Get only the necessary actions from props to be used by Favorites.
  */
-export const useFavoritesMutators = (props: SubdockActionsProps) => {
+export const useFavoritesMutators = (props: SubdockActionsProps): RawFavoriteActions => {
+  // `useMutation` of @apollo/react-hooks returns a `[mutate, result]` tuple
+  const [onSelect] = useSelectFavoriteMutation();
+  const [onClose] = useCloseFavoriteMutation();
+  const [onClickFavorite] = useUnpinFavoriteMutation();
+  const [onClickDetach] = useDetachFavoriteMutation();
+
   return {
-    onSelect: useSelectFavoriteMutation(),
-    onClose: useCloseFavoriteMutation(),
-    onClickFavorite: useUnpinFavoriteMutation(),
+    onSelect,
+    onClose,
+    onClickFavorite,
     onClickAttach: props.onAttachTab,
-    onClickDetach: useDetachFavoriteMutation(),
+    onClickDetach,
   };
 };
 
