@@ -8,10 +8,9 @@ import { findIndex, prop, propEq, tail } from 'ramda';
 import React from 'react';
 import { findDOMNode } from 'react-dom';
 import ImmutablePropTypes from 'react-immutable-proptypes';
-import { compose } from 'react-apollo';
 import injectSheet from '../ui/injectSheet';
 import { connect } from 'react-redux';
-import { bindActionCreators } from 'redux';
+import { bindActionCreators, compose } from 'redux';
 import scrollIntoViewIfNeeded from 'scroll-into-view-if-needed';
 
 import { withGetActivity } from '../activity/queries@local.gql.generated';

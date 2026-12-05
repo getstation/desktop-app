@@ -1,7 +1,7 @@
 import { Button, Icon, ThemeTypes as Theme } from '@getstation/theme';
 import * as React from 'react';
 import injectSheet from '../../ui/injectSheet';
-import { compose } from 'react-apollo';
+import { compose } from 'redux';
 import * as shortid from 'shortid';
 import { oc } from 'ts-optchain';
 import { getApplicationIconURL, getApplicationManifestURL, getApplicationId } from '../../applications/get';

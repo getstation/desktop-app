@@ -8493,7 +8493,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"apollo-utilities@npm:1.3.4, apollo-utilities@npm:^1.0.0, apollo-utilities@npm:^1.0.1, apollo-utilities@npm:^1.2.1, apollo-utilities@npm:^1.3.0, apollo-utilities@npm:^1.3.4":
+"apollo-utilities@npm:1.3.4, apollo-utilities@npm:^1.0.0, apollo-utilities@npm:^1.0.1, apollo-utilities@npm:^1.3.0, apollo-utilities@npm:^1.3.4":
   version: 1.3.4
   resolution: "apollo-utilities@npm:1.3.4"
   dependencies:
@@ -26393,25 +26393,6 @@ __metadata:
   languageName: node
   linkType: hard
 
-"react-apollo@https://registry.npmjs.org/@magne4000/react-apollo/-/react-apollo-2.5.6.tgz":
-  version: 2.5.6
-  resolution: "react-apollo@https://registry.npmjs.org/@magne4000/react-apollo/-/react-apollo-2.5.6.tgz"
-  dependencies:
-    apollo-utilities: "npm:^1.2.1"
-    hoist-non-react-statics: "npm:^3.3.0"
-    lodash.isequal: "npm:^4.5.0"
-    prop-types: "npm:^15.7.2"
-    ts-invariant: "npm:^0.4.0"
-    tslib: "npm:^1.9.3"
-  peerDependencies:
-    apollo-client: ^2.5.1
-    graphql: ^0.11.0 || ^0.12.0 || ^0.13.0 || ^14.0.0
-    react: ^15.0.0 || ^16.0.0
-    react-dom: ^15.0.0 || ^16.0.0
-  checksum: 10c0/e5b8ec90fda5e7bf24f9fa6bd043acb17bf9372bc16c88e6f033776f453ee9a4005b35efd4a20f5b2a421ba5e4baa88828b720db5767291b453bcaadfe957760
-  languageName: node
-  linkType: hard
-
 "react-apollo@npm:^3.1.5":
   version: 3.1.5
   resolution: "react-apollo@npm:3.1.5"
@@ -30132,7 +30113,7 @@ __metadata:
     raw-loader: "npm:^4.0.2 "
     re-reselect: "npm:^0.6.0"
     react: "npm:^18.3.1"
-    react-apollo: "https://registry.npmjs.org/@magne4000/react-apollo/-/react-apollo-2.5.6.tgz"
+    react-apollo: "npm:^3.1.5"
     react-apollo-hooks: "npm:^0.4.5"
     react-click-outside: "github:tj/react-click-outside"
     react-dnd: "npm:^7.4.5"
