@@ -8,6 +8,7 @@ const appData = Immutable.Map({
   autoLaunchEnabled: true,
   hideMainMenu: true,
   minimizeToTray: false,
+  openLinksInDefaultBrowser: false,
   downloadFolder: '/any/path',
   promptDownload: false
 });
@@ -17,6 +18,7 @@ const appData2 = Immutable.Map({
   autoLaunchEnabled: true,
   hideMainMenu: true,
   minimizeToTray: false,
+  openLinksInDefaultBrowser: false,
   downloadFolder: '/any/path',
   promptDownload: true
 });
@@ -27,6 +29,7 @@ const wrongData = Immutable.Map({
   autoLaunchEnabled: true,
   hideMainMenu: true,
   minimizeToTray: false,
+  openLinksInDefaultBrowser: false,
   downloadFolder: '/any/path',
   promptDownload: false
 });
@@ -40,6 +43,7 @@ const correctedData = {
   autoLaunchEnabled: true,
   hideMainMenu: true,
   minimizeToTray: false,
+  openLinksInDefaultBrowser: false,
   downloadFolder: '/any/path',
   promptDownload: false
 };
