@@ -9,11 +9,11 @@ async function migrateData(sequelize) {
 
   const transaction = await sequelize.transaction();
 
-  sequelize.query(`
+  await sequelize.query(`
     DROP TABLE IF EXISTS ServiceApplicationIdMapping
     `, { transaction });
 
-  sequelize.query(`
+  await sequelize.query(`
     CREATE TEMPORARY TABLE ServiceApplicationIdMapping (
         serviceId VARCHAR(255),
         applicationId VARCHAR(255)
@@ -21,14 +21,14 @@ async function migrateData(sequelize) {
     `, { transaction });
 
   const { mapping } = require('../migration-data/service-id-to-manifest-url.json');
-  sequelize.query(`
+  await sequelize.query(`
       INSERT INTO ServiceApplicationIdMapping (serviceId, applicationId)
       VALUES ${mapping.map(m => `("${m.serviceId}", "${m.appStoreApplicationId}")`).join(', \n')};
     `, { transaction });
 
   // create a JSON by concatenation to obtain something like {"id":"recipe/23","platform":"appstore"}
 
-  sequelize.query(`
+  await sequelize.query(`
       UPDATE application
       SET installContext = '{"id":"' || (
         SELECT applicationId

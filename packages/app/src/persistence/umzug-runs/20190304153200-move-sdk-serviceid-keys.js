@@ -9,11 +9,11 @@ async function migrateData(sequelize) {
 
   const transaction = await sequelize.transaction();
 
-  sequelize.query(`
+  await sequelize.query(`
     DROP TABLE IF EXISTS ServiceApplicationIdMapping
     `, { transaction });
 
-  sequelize.query(`
+  await sequelize.query(`
     CREATE TEMPORARY TABLE ServiceApplicationIdMapping (
         serviceId VARCHAR(255),
         manifestURL VARCHAR(255)
@@ -21,13 +21,13 @@ async function migrateData(sequelize) {
     `, { transaction });
 
   const { mapping } = require('../migration-data/service-id-to-manifest-url.json');
-  sequelize.query(`
+  await sequelize.query(`
       INSERT INTO ServiceApplicationIdMapping (serviceId, manifestURL)
       VALUES ${mapping.map(m => `("${m.serviceId}", "${m.manifestURL}")`).join(', \n')};
     `, { transaction });
 
   // Activity
-  sequelize.query(`
+  await sequelize.query(`
       UPDATE activity
       SET manifestURL = (
         SELECT manifestURL
@@ -42,7 +42,7 @@ async function migrateData(sequelize) {
     `, { transaction });
 
   // servicesData
-  sequelize.query(`
+  await sequelize.query(`
       UPDATE servicesData
       SET manifestURL = (
         SELECT manifestURL
