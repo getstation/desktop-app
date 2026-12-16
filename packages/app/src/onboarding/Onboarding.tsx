@@ -7,7 +7,6 @@ import { validate as validateEmail } from 'isemail';
 import * as React from 'react';
 import { connect } from 'react-redux';
 import { bindActionCreators, compose } from 'redux';
-import ui from 'redux-ui';
 import {
   MinimalApplication,
   Props as WithMyApplicationsProps,
@@ -24,6 +23,7 @@ import {
 } from './queries@local.gql.generated';
 
 import { OnboardingType } from '../ui/types';
+import ui from '../ui/withUI';
 import { manifestToMinimalApplication, search } from '../../manifests';
 
 export interface DispatchFromProps {

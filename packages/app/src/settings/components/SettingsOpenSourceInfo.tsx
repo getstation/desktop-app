@@ -1,8 +1,7 @@
 import { Button, Size } from '@getstation/theme';
 import * as remote from '@electron/remote';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export interface Classes {
   container: string,

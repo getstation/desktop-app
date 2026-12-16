@@ -8,6 +8,7 @@ import { MutateSetSearchStringProps } from '@src/graphql/types/mutateSetSearchSt
 import styles, { AppStoreCustomAppsNotFoundClasses } from './styles';
 
 export interface AppStoreCustomAppsNotFoundProps {
+  children?: React.ReactNode;
   classes?: AppStoreCustomAppsNotFoundClasses,
 }
 

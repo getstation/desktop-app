@@ -1,6 +1,6 @@
 import * as React from 'react';
-// @ts-ignore
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
+import { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes, Icon, IconSymbol } from '@getstation/theme';
 import { roundedBackground } from '@getstation/theme/dist/jss';
 import { MinimalApplication } from '../graphql/withApplications';
@@ -101,7 +101,7 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class ApplicationImpl extends React.PureComponent<Props, {}> {
   iconRef: any;

@@ -85,8 +85,7 @@ class NotificationGroup extends React.PureComponent<Props> {
                 toggleVisibility={this.props.toggleVisibility}
               />
             </CSSTransition>
-          )
-          }
+          ).toArray()}
         </TransitionGroup>
       </div>
     );

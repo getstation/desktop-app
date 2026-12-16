@@ -4,8 +4,7 @@ import { getHighlightGradient, Icon, IconSymbol, roundedBackground, ThemeTypes a
 import * as classNames from 'classnames';
 // @ts-ignore: no declaration file
 import * as isBlank from 'is-blank';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 import AppIcon from '../../dock/components/AppIcon';
 

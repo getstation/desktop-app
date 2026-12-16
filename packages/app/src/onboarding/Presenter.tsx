@@ -2,8 +2,7 @@ import { GradientType, SlideX, ThemeTypes, withGradient } from '@getstation/them
 import * as classNames from 'classnames';
 // @ts-ignore: no declaration file
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 import { MinimalApplication } from '../applications/graphql/withApplications';
 import TrafficLights from '../dock/components/TrafficLights';
 import { OnboardingDockIcon } from './components/OnboardingDockIcon';

@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import NotificationCenterSnoozePanelItem from './NotiticationCenterSnoozePanelItem';
 import { minutesBeforeHeightAm } from '../utils';
 

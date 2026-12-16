@@ -1,8 +1,7 @@
 import { Icon, IconSymbol, ThemeTypes } from '@getstation/theme';
 import * as classNames from 'classnames';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { MinimalApplication } from '../../applications/graphql/withApplications';
 import AppIcon from '../../dock/components/AppIcon';
 

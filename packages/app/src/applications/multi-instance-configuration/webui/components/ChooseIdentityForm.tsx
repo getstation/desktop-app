@@ -1,7 +1,6 @@
 import { Button, Size, Style } from '@getstation/theme';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../../ui/injectSheet';
 import { identitiesStyle, IdentitiesStylesType } from './styles';
 
 export interface Props {

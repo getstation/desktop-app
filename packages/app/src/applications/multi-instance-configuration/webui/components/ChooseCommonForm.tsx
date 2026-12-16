@@ -1,8 +1,7 @@
 import { Button, Size, Style, Tooltip } from '@getstation/theme';
 import * as classNames from 'classnames';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../../ui/injectSheet';
 import { styles, StylesType } from './styles';
 
 const isBlank = require('is-blank') as (v: any) => boolean;

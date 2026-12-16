@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export interface Props {
   classes?: any,

@@ -1,7 +1,6 @@
 import { Button, IconSymbol, Style, Switcher, ThemeTypes, Tooltip, ButtonIcon, Size } from '@getstation/theme';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 interface Classes {
   actions: string,

@@ -6,7 +6,7 @@ export type WithCustomApplicationsProps = {
   loading: boolean,
 };
 
-export default function withCustomApplications(Component: React.Component<any>) {
+export default function withCustomApplications(Component: React.ComponentType<any>) {
   return (props: any) => {
     const [data, setData] = React.useState<WithCustomApplicationsProps>({
       privateApps: [],

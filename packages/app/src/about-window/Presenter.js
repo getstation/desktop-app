@@ -1,6 +1,6 @@
 import PropTypes from 'prop-types';
 import React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 import SVGInline from 'react-svg-inline';
 
 import OSBar from '../os-bar/OSBar';

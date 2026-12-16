@@ -1,10 +1,9 @@
-import { BrowserXThemeProvider, withBrowserXTheme } from '@getstation/theme';
+import { BrowserXThemeProvider } from '@getstation/theme';
 import AppStorePane from '@src/components/AppStorePane';
 import Client from '@src/graphql/Client';
 import * as React from 'react';
 import { BrowserRouter as Router } from 'react-router-dom';
 import { ApolloProvider } from 'react-apollo';
-import { ThemeProvider } from 'react-jss';
 import { connect } from 'react-redux';
 import { bindActionCreators, Dispatch } from 'redux';
 
@@ -13,11 +12,6 @@ import { MinimalApplication } from '../../app/src/applications/graphql/withAppli
 import { PopularApps } from '../../app/manifests';
 
 export { ContextEnvPlatform };
-
-// Used to extract `react-jss`'s Theme provided with `react-jss` v8
-// in `@getstation/theme` and provide it back in `react-jss` v10.
-// @ts-ignore theme types mismatch
-const ThemeForwarder = withBrowserXTheme(ThemeProvider);
 
 interface IStateProps {
   foo: string;
@@ -112,24 +106,22 @@ class AppImpl extends React.Component<Props, IState> {
       <AppStoreContext.Provider value={appStoreContext}>
         <ApolloProvider client={Client}>
           <BrowserXThemeProvider>
-            <ThemeForwarder>
-              <Router>
-                <div>
-                  <AppStorePane
-                    appStoreContext={appStoreContext}
-                    availableApplicationsToInstall={availableApplicationsToInstall}
-                    themeColors={themeColors}
-                    onAddApplication={(applicationId: string, manifestURL: string) =>
-                      installApplication!(applicationId, manifestURL)
-                    }
-                    onSearch={search}
-                    mostPopularApps={mostPopularApps}
-                    allCategories={allCategories}
-                    applicationsByCategory={applicationsByCategory}
-                  />
-                </div>
-              </Router>
-            </ThemeForwarder>
+            <Router>
+              <div>
+                <AppStorePane
+                  appStoreContext={appStoreContext}
+                  availableApplicationsToInstall={availableApplicationsToInstall}
+                  themeColors={themeColors}
+                  onAddApplication={(applicationId: string, manifestURL: string) =>
+                    installApplication!(applicationId, manifestURL)
+                  }
+                  onSearch={search}
+                  mostPopularApps={mostPopularApps}
+                  allCategories={allCategories}
+                  applicationsByCategory={applicationsByCategory}
+                />
+              </div>
+            </Router>
           </BrowserXThemeProvider>
         </ApolloProvider>
       </AppStoreContext.Provider>

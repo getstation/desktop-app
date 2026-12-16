@@ -2,6 +2,9 @@
 # for the **local** GraphQL API
 schema: ./src/graphql/schema.graphql
 overwrite: true
+# generated components, HOCs and hooks target react-apollo 3 (@apollo/react-*)
+config:
+  reactApolloVersion: 3
 generates:
   ./src/graphql/resolvers-types.generated.ts:
     config:

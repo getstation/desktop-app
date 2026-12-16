@@ -3,8 +3,7 @@ import * as classNames from 'classnames';
 import * as React from 'react';
 // @ts-ignore: no declaration file
 import ClickOutside from 'react-click-outside';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 // @ts-ignore: no declaration file
 import KeyHandler, { KEYDOWN } from 'react-key-handler';
 

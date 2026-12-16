@@ -1,8 +1,7 @@
 import { Button, Size, Style } from '@getstation/theme';
 import * as React from 'react';
-import { compose } from 'react-apollo';
 import { connect } from 'react-redux';
-import { bindActionCreators } from 'redux';
+import { bindActionCreators, compose } from 'redux';
 import { getAppStoreTab } from '../../../app-store/selectors';
 import { dispatchUrl, navigateToApplicationTab } from '../../../applications/duck';
 import { StationState } from '../../../types';

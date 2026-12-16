@@ -1,7 +1,6 @@
 import { Icon, IconSymbol, ThemeTypes as Theme } from '@getstation/theme';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import * as log from 'electron-log';
 import { logger } from '../../api/logger';
 
@@ -99,7 +98,7 @@ const styles = (theme: Theme) => {
     icon: {
       width: (props: Props) => smallIcon(props) ? 60 : 120,
       height: (props: Props) => smallIcon(props) ? 60 : 120,
-      animation: (props: Props) => stopAnimation(props) ? 'none' : '3s ease-in-out 0s infinite pulsation',
+      animation: (props: Props) => stopAnimation(props) ? 'none' : '3s ease-in-out 0s infinite $pulsation',
     },
     unhappyIcon: {
       opacity: 0.8,

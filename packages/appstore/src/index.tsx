@@ -1,5 +1,5 @@
 import * as React from 'react';
-import * as ReactDOM from 'react-dom';
+import { createRoot } from 'react-dom/client';
 import { Provider } from 'react-redux';
 import { applyMiddleware, createStore, Store } from 'redux';
 import createSagaMiddleware from 'redux-saga';
@@ -20,8 +20,10 @@ sagaMiddleware.run(rootSaga);
 // @ts-ignore : global
 window.appStore = store;
 
+const root = createRoot(document.getElementById('root')!);
+
 const renderRoot = (app: JSX.Element) => {
-  ReactDOM.render(app, document.getElementById('root'));
+  root.render(app);
 };
 
 if (process.env.NODE_ENV === 'production') {

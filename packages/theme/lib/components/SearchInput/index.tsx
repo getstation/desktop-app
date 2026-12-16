@@ -2,7 +2,7 @@ import { Icon, IconSymbol } from '../Icon';
 import * as Mousetrap from 'mousetrap';
 import * as React from 'react';
 import { DebounceInput } from 'react-debounce-input';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { createStyles, ThemeTypes } from '../../types';
 
 export interface OwnProps {
@@ -39,20 +39,20 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class SearchInputImpl extends React.PureComponent<Props, {}> {
-  inputRef: any;
+  inputRef: React.RefObject<HTMLInputElement>;
 
   constructor(props: Props) {
     super(props);
 
-    this.inputRef = React.createRef();
+    this.inputRef = React.createRef<HTMLInputElement>();
   }
 
-  componentWillMount() {
+  componentDidMount() {
     Mousetrap.bind('mod+f', (e: any) => {
-      if (this.inputRef) {
+      if (this.inputRef.current) {
         e.preventDefault();
         this.inputRef.current.focus();
       }
@@ -83,7 +83,8 @@ class SearchInputImpl extends React.PureComponent<Props, {}> {
           placeholder={placeholder}
           value={value}
           onChange={this.handleInputChange}
-          ref={this.inputRef}
+          // `ref` would give the DebounceInput instance, `inputRef` the <input> element
+          inputRef={this.inputRef}
         />
       </div>
     );
