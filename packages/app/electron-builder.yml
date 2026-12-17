@@ -62,6 +62,9 @@ win:
   artifactName: ${productName}-v${version}-${os}-${arch}.${ext}
   verifyUpdateCodeSignature: false
 
+nsis:
+  buildUniversalInstaller: false
+
 linux:
   target:
     - AppImage
