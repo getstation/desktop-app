@@ -87,10 +87,7 @@ const webviewMethods: WebviewMethods = {
   'go-back': (webview) => webview.isReady() && webview.goBack(),
   'go-forward': (webview) => webview.isReady() && webview.goForward(),
   'toggle-dev-tools': (webview) => webview.isReady() && toggleDevTools(webview),
-  'copy-url-to-clipboard': (webview) => webview.isReady() && remote.clipboard.write({
-    bookmark: webview.getTitle(),
-    text: webview.getURL(),
-  }),
+  'copy-url-to-clipboard': (webview) => webview.isReady() && remote.clipboard.writeText(webview.getURL()),
   'paste-and-match-style': (webview) => webview.isReady() && webview.pasteAndMatchStyle(),
 };
 

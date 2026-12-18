@@ -2325,7 +2325,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"@electron/notarize@npm:2.5.0, @electron/notarize@npm:^2.3.2":
+"@electron/notarize@npm:2.5.0":
   version: 2.5.0
   resolution: "@electron/notarize@npm:2.5.0"
   dependencies:
@@ -29794,7 +29794,6 @@ __metadata:
     "@babel/preset-env": "npm:^7.7.1"
     "@babel/preset-react": "npm:^7.7.0"
     "@babel/runtime": "npm:^7.4.3"
-    "@electron/notarize": "npm:^2.3.2"
     "@electron/remote": "npm:^2.1.3"
     "@getstation/apollo-link-reactive-schema": "npm:^1.0.0"
     "@getstation/appstore": "workspace:*"

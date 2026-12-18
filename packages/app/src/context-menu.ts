@@ -126,7 +126,7 @@ export default class ContextMenu extends EventEmitter {
           id: 'copyImageUrl',
           label: 'Copy Image URL',
           click() {
-            clipboard.writeText(props.srcURL);
+            void clipboard.writeText(props.srcURL);
           },
         },
         {
@@ -144,10 +144,7 @@ export default class ContextMenu extends EventEmitter {
           id: 'copyLink',
           label: 'Copy Link',
           click() {
-            clipboard.write({
-              bookmark: props.linkText,
-              text: props.linkURL,
-            });
+            void clipboard.writeText(props.linkURL);
           },
         },
         {
