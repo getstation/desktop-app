@@ -10,7 +10,6 @@ asar: true
 # electron-builder's smartUnpack already unpacks any package holding .node/.dll.
 
 afterPack: '../../scripts/after-pack.js'
-afterSign: '../../scripts/notarize.js'
 
 directories:
   output: '../../release'
