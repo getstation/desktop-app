@@ -4,12 +4,8 @@ on:
     branches:
       - main
   pull_request:
-    branches:
-      - "**"
-    ## This is used to not re-run the build if only thoses files have changed
-    paths-ignore:
-      - "README.md"
-      - "CHANGELOG.md"
+    types: [opened, reopened, synchronize]
+
 jobs:
   Linux:
     runs-on: ubuntu-latest
