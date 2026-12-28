@@ -3,8 +3,6 @@ import * as React from 'react';
 import { connect } from 'react-redux';
 import { bindActionCreators, compose } from 'redux';
 // @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
-// @ts-ignore: no declaration file
 import * as SimpleIcons from 'simple-icons';
 import { withGetActivity } from '../activity/queries@local.gql.generated';
 import { getFocus } from '../app/selectors';
@@ -27,6 +25,7 @@ import {
 } from './duck';
 import { findItemById, getId } from './helpers/utils';
 import { canShowInsert, getResultsJS, getSearchSessionId, getSearchValue, isVisible } from './selectors';
+import { updateUI } from '../ui/actionReducer';
 
 const kbShortcut = SHORTCUTS.bang.kbd.replace(' ', '+');
 

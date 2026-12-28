@@ -8,8 +8,7 @@ import { createRoot, Root } from 'react-dom/client';
 import { Provider } from 'react-redux';
 import { combineReducers } from 'redux-immutable';
 import { createStore } from 'redux';
-// @ts-ignore: no declaration file
-import reduxUI from 'redux-ui/transpiled/action-reducer';
+import reduxUI from '../../../src/ui/actionReducer';
 
 import withUI from '../../../src/ui/withUI';
 

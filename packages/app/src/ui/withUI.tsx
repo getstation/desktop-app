@@ -1,8 +1,8 @@
 import * as Immutable from 'immutable';
 import * as React from 'react';
 import { useDispatch, useSelector, useStore } from 'react-redux';
-// @ts-ignore: no declaration file
-import { massUpdateUI, mountUI, setDefaultUI, unmountUI, updateUI } from 'redux-ui/transpiled/action-reducer';
+
+import { massUpdateUI, mountUI, setDefaultUI, unmountUI, updateUI } from './actionReducer';
 
 /**
  * Replacement of the component decorator of `redux-ui` (`import ui from 'redux-ui'`).
@@ -10,7 +10,7 @@ import { massUpdateUI, mountUI, setDefaultUI, unmountUI, updateUI } from 'redux-
  * The original relies on the legacy context API (`childContextTypes` / `contextTypes`)
  * and on a nested `react-redux` 4, both unsupported by `react-redux` >= 6 and flagged by
  * React 18.3. This one is built on `react-redux` hooks. It reuses the action creators and the
- * reducer of `redux-ui` (`reducers/index.ts`), so the shape of the `ui` state is unchanged.
+ * reducer ported from `redux-ui` (`actionReducer.ts`), so the shape of the `ui` state is unchanged.
  *
  * Same props contract as `redux-ui`: the wrapped component receives `ui` (its state),
  * `updateUI(name, value)` / `updateUI({ ...values })`, `resetUI()`, `uiKey` and `uiPath`.
@@ -100,7 +100,7 @@ export default function withUI<UIStateShape extends AnyProps>(opts: UIOptions<UI
             'Declare it in the `state` option of withUI before using it.'
           );
         }
-        dispatch(updateUI(path, name, value));
+        dispatch(updateUI(path, name as string, value));
       }, [dispatch]);
 
       const resetUI = React.useCallback(() => {

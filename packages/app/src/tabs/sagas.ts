@@ -1,7 +1,5 @@
 import { SagaIterator } from 'redux-saga';
 import { all, call, delay, put, select } from 'redux-saga/effects';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { navigateToApplicationTab, setActiveTab, setHomeTabAsActive } from '../applications/duck';
 import { getApplicationActiveTab, getApplicationId } from '../applications/get';
 import {
@@ -28,6 +26,7 @@ import {
 } from './duck';
 import { getTabApplicationId, getTabId, getTabIsApplicationHome } from './get';
 import { getTabById, getTabsForApplication } from './selectors';
+import { updateUI } from '../ui/actionReducer';
 
 function* doCloseTab(
   { tabId, navigation }: closeTabAction

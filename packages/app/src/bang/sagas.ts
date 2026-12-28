@@ -7,8 +7,6 @@ import { SagaIterator } from 'redux-saga';
 import { delay } from 'redux-saga/effects';
 import { all, call, fork, put, select, getContext } from 'redux-saga/effects';
 import { Selector } from 'reselect';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { flatten, uniqBy } from 'ramda';
 import { noop } from 'ramda-adjunct';
 import { Subscription, Subject, combineLatest } from 'rxjs';
@@ -54,6 +52,7 @@ import { ActivityEntry } from '../activity/types';
 import { getHistoryItems } from '../history/selectors';
 import { getFavoritesWithApplications } from '../favorites/selectors';
 import { StationState } from '../types';
+import { updateUI } from '../ui/actionReducer';
 
 const TOP_HITS_ITEMS = 3;
 

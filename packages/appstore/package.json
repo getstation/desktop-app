@@ -60,7 +60,6 @@
     "@babel/core": "^7.7.7",
     "@babel/preset-env": "^7.7.1",
     "@babel/preset-react": "^7.7.0",
-    "@babel/traverse": "7.6.0",
     "@graphql-codegen/cli": "1.8.3",
     "@graphql-codegen/import-types-preset": "1.8.3",
     "@graphql-codegen/near-operation-file-preset": "1.8.3",

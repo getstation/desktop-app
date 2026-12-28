@@ -4,13 +4,12 @@ import * as React from 'react';
 import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
 import { bindActionCreators, compose } from 'redux';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { oc } from 'ts-optchain';
 import { StationState } from '../../types';
 import { resetApplication, ResetApplicationAction } from '../duck';
 import { withGetApplication } from '../queries@local.gql.generated';
 import { getUIConfirmResetApplicationModalIsVisible } from '../selectors';
+import { updateUI } from '../../ui/actionReducer';
 
 const currentWindowId = remote.getCurrentWindow().id;
 

@@ -8,8 +8,6 @@ import { InMemoryCache, NormalizedCacheObject } from 'apollo-cache-inmemory';
 import ApolloClient from 'apollo-client';
 import { PubSub } from 'graphql-subscriptions';
 // @ts-ignore no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
-// @ts-ignore no declaration file
 import { openProcessManager, setFullScreenState, setOnlineStatus, toggleKbdShortcuts } from './app/duck';
 import { getFocus } from './app/selectors';
 import {
@@ -59,6 +57,7 @@ import URLRouter from './urlrouter/URLRouter';
 import { closeCurrentTab } from './tabs/duck';
 import { BrowserWindowManagerProviderServiceImpl } from './services/services/browser-window/worker';
 import { ElectronAppServiceProviderServiceImpl } from './services/services/electron-app/worker';
+import { updateUI } from './ui/actionReducer';
 
 export class BrowserXAppWorker {
   public store: StationStoreWorker;
