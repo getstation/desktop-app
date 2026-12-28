@@ -1,6 +1,5 @@
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { GradientType, withGradient } from '@getstation/theme';
 
 interface Classes {
@@ -8,6 +7,7 @@ interface Classes {
 }
 
 interface Props {
+  children?: React.ReactNode,
   classes?: Classes,
   themeGradient: string,
   onClickDock: () => void,

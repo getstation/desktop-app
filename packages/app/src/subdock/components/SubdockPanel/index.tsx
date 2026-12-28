@@ -1,7 +1,4 @@
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
-import ReactDOM = require('react-dom');
 
 import { ActiveTab } from '../../Container';
 
@@ -59,7 +56,7 @@ class SubdockPanel extends React.PureComponent<Props, State> {
     onOpenNewTab();
 
     if (this.tabsRef.current) {
-      const element = ReactDOM.findDOMNode(this.tabsRef.current) as Element;
+      const element = this.tabsRef.current;
       if (element && element.scrollTop) {
         element.scrollTop = 0;
       }

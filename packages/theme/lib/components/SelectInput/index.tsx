@@ -1,6 +1,6 @@
 import React from 'react';
 import Select, { components } from 'react-select';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { OptionProps } from 'react-select/src/components/Option';
 import { NoticeProps } from 'react-select/src/components/Menu';
 import { InputActionMeta } from 'react-select/src/types';
@@ -110,7 +110,7 @@ export interface SelectInputOption {
 
 type ValueType<T> = T | ReadonlyArray<T> | null | undefined;
 
-type Props = OwnProps & WithSheet<IgnoreJSSNested<typeof styles>, {}>;
+type Props = OwnProps & WithStylesProps<IgnoreJSSNested<typeof styles>>;
 
 class SelectInputImpl extends React.Component<Props> {
   constructor(props: Props) {

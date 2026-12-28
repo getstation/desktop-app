@@ -1,6 +1,5 @@
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { Provider } from '../types';
 import { ProvidersForm } from '../providers';
 import { AddPasswordManagerAction, ConfigurationStep } from '../duck';

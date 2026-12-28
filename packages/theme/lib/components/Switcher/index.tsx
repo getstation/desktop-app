@@ -1,6 +1,6 @@
 import classNames = require('classnames');
 import * as React from 'react';
-import injectSheet, { CSSProperties, WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import * as shortid from 'shortid';
 import { IgnoreJSSNested } from '../../types';
 import { Tooltip } from '../Tooltip';
@@ -36,7 +36,7 @@ const styles = {
     width: '200%',
     ...transition,
   },
-  button: ((props: OwnProps): CSSProperties<OwnProps> => ({
+  button: ((props: OwnProps): any => ({
     backgroundSize: '100%',
     background: 'gray',
     boxSizing: 'border-box',
@@ -86,7 +86,7 @@ const styles = {
       textAlign: 'center',
     },
   },
-  viewport: ((props: OwnProps): CSSProperties<OwnProps> => ({
+  viewport: ((props: OwnProps): any => ({
     boxSizing: 'content-box',
     display: 'block',
     width: '44px',
@@ -143,7 +143,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<IgnoreJSSNested<typeof styles>, {}>;
+type Props = OwnProps & WithStylesProps<IgnoreJSSNested<typeof styles>>;
 
 class SwitcherImpl extends React.PureComponent<Props, {}> {
   static defaultProps = {

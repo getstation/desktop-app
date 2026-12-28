@@ -2,11 +2,9 @@ import { Hint, IconSymbol, Size, Switcher, TEXT, ThemeTypes as Theme, Tooltip, B
 import * as classNames from 'classnames';
 import { Iterable, List } from 'immutable';
 import * as React from 'react';
-import { compose } from 'react-apollo';
-// @ts-ignore no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
-import { bindActionCreators } from 'redux';
+import { bindActionCreators, compose } from 'redux';
 import { oc } from 'ts-optchain';
 import { uninstallAllInstances } from '../../abstract-application/duck';
 import { withCheckForUpdatesApplicationMutation, withGetAbstractApplication } from '../../abstract-application/queries@local.gql.generated';
@@ -366,7 +364,8 @@ class AppImpl extends React.PureComponent<Props, State> {
   }
 }
 
-const App = compose(
+// redux `compose` is typed (the one of react-apollo 2 was not): say what the HOCs chain returns
+const App = compose<React.ComponentType<any>>(
   // React Apollo HOC are not pure
   // let's wrap this in a pure component so that we get a performance boost
   pure,

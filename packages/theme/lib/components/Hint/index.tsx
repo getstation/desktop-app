@@ -1,5 +1,5 @@
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { Icon, IconSymbol } from '../Icon';
 import { Tooltip } from '../Tooltip';
 
@@ -37,7 +37,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<typeof styles, {}>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class HintImpl extends React.PureComponent<Props, {}> {
   static defaultProps = {

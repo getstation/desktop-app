@@ -3,8 +3,7 @@ import * as Fuse from 'fuse.js';
 // @ts-ignore: no declaration file
 import * as isBlank from 'is-blank';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { AccountsAction, AccountsStep } from '../duck';
 import { Account, PasswordManager } from '../types';
 

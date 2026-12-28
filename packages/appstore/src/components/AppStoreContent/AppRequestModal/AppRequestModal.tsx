@@ -11,6 +11,7 @@ import AppRequestError
   from '@src/components/AppStoreContent/AppStoreRequest/AppRequestSteps/AppRequestError/AppRequestError';
 
 interface IOwnProps {
+  children?: React.ReactNode;
   classes?: AppRequestModalClasses,
   closeModal: () => void,
   isRequestError: boolean,

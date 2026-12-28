@@ -131,7 +131,7 @@ const styles = (theme: ThemeTypes) => createStyles({
     opacity: (({ isLoading } : ButtonProps) => isLoading ? 1 : 0) as any,
     transition: 'opacity 300ms',
     '& svg': {
-      animation: `spin 1.5s cubic-bezier(0.82, 0.26, 0.25, 0.68) infinite`,
+      animation: `$spin 1.5s cubic-bezier(0.82, 0.26, 0.25, 0.68) infinite`,
       animationPlayState: (({ isLoading } : ButtonProps) => isLoading ? 'running' : 'paused') as any,
     },
   },
@@ -144,7 +144,8 @@ export class ButtonImpl extends React.Component<ButtonProps & InjectSheetProps, 
   };
 
   render() {
-    const { classes, className: upperClassName, btnSize, btnStyle, sheet: _, ...buttonProps } = this.props;
+    // isLoading only drives the styles, it must not reach the DOM element
+    const { classes, className: upperClassName, btnSize, btnStyle, isLoading: _isLoading, sheet: _, ...buttonProps } = this.props;
 
     const sizeClassNames = {
       [Size.XXXSMALL]: classes.buttonXXXSmall,

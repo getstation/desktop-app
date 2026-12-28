@@ -130,7 +130,7 @@ export enum SvgSymbol {
 }
 
 type SvgComponents = {
-  [key in SvgSymbol]: React.SFC<React.SVGProps<SVGSVGElement>>;
+  [key in SvgSymbol]: React.FunctionComponent<React.SVGProps<SVGSVGElement>>;
 };
 
 const components: SvgComponents = {

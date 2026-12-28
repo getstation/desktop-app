@@ -1,6 +1,6 @@
 import PropTypes from 'prop-types';
 import React, { PureComponent } from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { Icon, IconSymbol } from '@getstation/theme';
 
 @injectSheet(theme => ({

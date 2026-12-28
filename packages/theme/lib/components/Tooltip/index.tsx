@@ -2,11 +2,12 @@ import PopperJS from 'popper.js';
 import * as React from 'react';
 // @ts-ignore: no declaration file
 import ReactHoverObserver from 'react-hover-observer';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { Manager, Popper, Reference } from 'react-popper';
 import classNames = require('classnames');
 
 interface OwnProps {
+  children?: React.ReactNode;
   className?: string;
   tooltip?: string;
   placement?: PopperJS.Placement;
@@ -19,6 +20,8 @@ interface OwnProps {
 interface State {
   isHovering: boolean;
   tooltipShown: boolean;
+  /** `tooltip` of the previous render, to detect a tooltip text that just appeared. */
+  previousTooltip?: string;
 }
 
 const styles = {
@@ -39,7 +42,7 @@ const styles = {
   },
 };
 
-type Props = OwnProps & WithSheet<typeof styles, {}>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class TooltipImpl extends React.PureComponent<Props, State> {
   static defaultProps = {
@@ -52,22 +55,32 @@ class TooltipImpl extends React.PureComponent<Props, State> {
     this.state = {
       isHovering: false,
       tooltipShown: false,
+      previousTooltip: props.tooltip,
     };
     this.handleHoverChanged = this.handleHoverChanged.bind(this);
   }
 
-  componentWillReceiveProps(nextProps: Props) {
-    const tooltipShown = Boolean(nextProps.tooltip && !this.props.tooltip);
+  /**
+   * `tooltipShown` means "the tooltip has been dismissed" (it is not rendered while true):
+   *  - a tooltip text that appears while the target is hovered is held back until the pointer
+   *    leaves (`handleHoverChanged` resets the flag), so it does not pop up under the cursor;
+   *  - otherwise, as long as the target is not hovered, the flag is cleared.
+   * Derived from the props (not set in an effect) so that no frame renders with a stale flag.
+   */
+  static getDerivedStateFromProps(props: Props, state: State): Partial<State> | null {
+    const tooltipAppeared = Boolean(props.tooltip && !state.previousTooltip);
 
-    if (tooltipShown) {
-      this.setState({ tooltipShown: true });
-      return;
+    let tooltipShown = state.tooltipShown;
+    if (tooltipAppeared) {
+      tooltipShown = true;
+    } else if (!state.isHovering) {
+      tooltipShown = false;
     }
 
-    if (!tooltipShown && !this.state.isHovering) {
-      this.setState({ tooltipShown: false });
-      return;
+    if (tooltipShown === state.tooltipShown && props.tooltip === state.previousTooltip) {
+      return null;
     }
+    return { tooltipShown, previousTooltip: props.tooltip };
   }
 
   handleHoverChanged({ isHovering }: { isHovering: boolean }) {

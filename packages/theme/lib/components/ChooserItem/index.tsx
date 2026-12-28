@@ -1,6 +1,6 @@
 import classNames from 'classnames';
 import * as React from 'react';
-import injectSheet, { WithSheet } from 'react-jss';
+import injectSheet, { WithStylesProps } from 'react-jss';
 import { ChooserItemTypes, createStyles, ThemeTypes } from '../../types';
 import { Button, Size as ButtonSize, Style as ButtonStyle } from '../Button';
 
@@ -55,7 +55,7 @@ const styles = (theme: ThemeTypes) => createStyles({
   },
 });
 
-type Props = OwnProps & WithSheet<typeof styles>;
+type Props = OwnProps & WithStylesProps<typeof styles>;
 
 class ChooserItemImpl extends React.PureComponent<Props, {}> {
   static defaultProps = {

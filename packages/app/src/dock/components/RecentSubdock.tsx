@@ -1,8 +1,7 @@
 import { GradientType, ThemeTypes, withGradient } from '@getstation/theme';
 import * as React from 'react';
 import { findDOMNode } from 'react-dom';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import {
   SearchPaneItemSelectedVia,
   cyclingStep as bangCyclingStep,

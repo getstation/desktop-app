@@ -4,7 +4,7 @@ import './dotenv';
 import { webFrame, ipcRenderer } from 'electron';
 import * as remote from '@electron/remote';
 import React from 'react';
-import ReactDOM from 'react-dom';
+import renderRoot from './render-root';
 import { Provider } from 'react-redux';
 import { ApolloProvider } from 'react-apollo';
 import { ApolloProvider as ApolloHooksProvider } from 'react-apollo-hooks';
@@ -24,14 +24,6 @@ window.Notification = BxNotification;
 // prevent app pinch zomming
 webFrame.setVisualZoomLevelLimits(1, 1);
 
-if (process.env.STATION_REACT_PERF) {
-  const Perf = require('react-addons-perf'); // eslint-disable-line global-require
-  window.Perf = Perf;
-  // use like this:
-  // Perf.start() and then Perf.stop()
-  // Perf.printWasted()
-}
-
 const currentWindow = remote.getCurrentWindow();
 
 const client = getGQlClient();
@@ -50,7 +42,7 @@ configureStore(actionsEmitter)
 const render = (store) => {
   const AppSub = require('./containers/AppSub').default; // eslint-disable-line global-require
 
-  ReactDOM.render(
+  renderRoot(
     <Provider store={store}>
       <ConsoleErrorBoundary>
         <ActionsBusReactContext.Provider value={{ actionsBus }}>

@@ -1,8 +1,7 @@
 import { Icon, IconSymbol, roundedBackground, Tooltip } from '@getstation/theme';
 import * as React from 'react';
 import * as classNames from 'classnames';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 
 export type Classes = {
   iconWrapper: string,

@@ -1,6 +1,5 @@
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../../ui/injectSheet';
 import { identitiesStyle } from './styles';
 import { JSSClasses } from '../../../../types';
 import { Tooltip } from '@getstation/theme';

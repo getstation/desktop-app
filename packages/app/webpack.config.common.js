@@ -68,7 +68,6 @@ const mutateAddRules = config => {
  */
 const mutateAddExternals = config => {
   // Used by window-open overload
-  config.externals.push('react-addons-perf');
 };
 
 /**

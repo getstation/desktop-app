@@ -1,7 +1,7 @@
 import { ThemeTypes as Theme, ButtonIcon, IconSymbol, Size, Style } from '@getstation/theme';
 import * as moment from 'moment';
 import * as React from 'react';
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { osName } from '../../utils/process';
 import { INFINITE, SYNC_WITH_OS } from '../constants';
 import NotificationCenterSnoozeButton from './NotificationCenterSnoozeButton';

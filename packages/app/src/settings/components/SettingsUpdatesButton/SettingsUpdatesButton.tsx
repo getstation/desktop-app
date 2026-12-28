@@ -1,8 +1,7 @@
 import { Button, Size } from '@getstation/theme';
 import ms = require('ms');
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../../ui/injectSheet';
 import {
   withGetAutoUpdateStatus, withCheckForUpdatesMutation, withQuitAndInstallMutation,
 } from './queries@local.gql.generated';
@@ -39,7 +38,7 @@ const styles = () => ({
     borderRadius: '100%',
     backgroundColor: 'transparent',
     border: '2px solid white',
-    animation: '3s ease-in-out 0s infinite checking',
+    animation: '3s ease-in-out 0s infinite $checking',
   },
   '@keyframes checking': {
     '0%': { transform: 'scale(0.8)' },

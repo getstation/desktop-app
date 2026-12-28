@@ -1,7 +1,6 @@
 import { Button, SearchInput, ServiceActionType, Size, theme } from '@getstation/theme';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { MinimalApplication } from '../../applications/graphql/withApplications';
 import Application from '../../applications/components/Application';
 

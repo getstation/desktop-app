@@ -6,8 +6,7 @@ import * as scrollIntoView from 'dom-scroll-into-view';
 import * as isBlank from 'is-blank';
 import * as React from 'react';
 import { findDOMNode } from 'react-dom';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../../ui/injectSheet';
 import { EMPTY_SECTION, flattenResults, sectionsAlwaysExpanded } from '../api';
 import { SearchResultSerialized, SearchSectionSerialized } from '../duck';
 import { findItemById, getId } from '../helpers/utils';
@@ -109,7 +108,7 @@ const itemIsCollapsed = (
     animationDuration: '2s',
     animationFillMode: 'forwards',
     animationIterationCount: 'infinite',
-    animationName: 'bangLoading',
+    animationName: '$bangLoading',
     animationTimingFunction: 'ease-in-out',
     opacity: 0.3,
     marginRight: 5,

@@ -1,7 +1,6 @@
 import * as classNames from 'classnames';
 import * as React from 'react';
-// @ts-ignore: no declaration file
-import injectSheet from 'react-jss';
+import injectSheet from '../ui/injectSheet';
 import DockNavigationButtons from '../dock-navigation/components/DockNavigationButtons';
 import TrafficLightsContainer from '../dock/components/TrafficLightsContainer';
 
