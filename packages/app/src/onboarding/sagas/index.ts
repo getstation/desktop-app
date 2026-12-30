@@ -1,7 +1,5 @@
 import { SagaIterator } from 'redux-saga';
 import { all, delay, fork, put, putResolve, select, take } from 'redux-saga/effects';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { setLoadingScreenVisibility, setShowLogin } from '../../app/duck';
 import { getShowLogin } from '../../app/selectors';
 import { changeSelectedApp } from '../../applications/duck';
@@ -9,6 +7,7 @@ import { getFirstApplicationIdInDock } from '../../dock/selectors';
 import { OnboardingType } from '../../ui/types';
 import { APP_STORE_STEP_FINISHED, markOnboardingAsDone } from '../duck';
 import ms = require('ms');
+import { updateUI } from '../../ui/actionReducer';
 
 function* doOnboardingIfNecessary() {
   const isOnboarded: boolean = yield select(getShowLogin);

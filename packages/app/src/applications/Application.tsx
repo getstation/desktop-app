@@ -22,8 +22,6 @@ import { noop, compact } from 'ramda-adjunct';
 import * as React from 'react';
 import { connect } from 'react-redux';
 import { bindActionCreators, compose } from 'redux';
-// @ts-ignore no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { filter, map } from 'rxjs/operators';
 import { Observable, Subscription } from 'rxjs';
 import { oc } from 'ts-optchain';
@@ -56,6 +54,7 @@ import { getApplicationDescription } from './selectors';
 import { ApplicationImmutable } from './types';
 // @ts-ignore no declaration file
 import { getForeFrontNavigationStateProperty } from './utils';
+import { updateUI } from '../ui/actionReducer';
 
 type WebviewMethod = (webview: ElectronWebview) => void;
 type WebviewMethods = {

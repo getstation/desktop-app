@@ -1,4 +1,3 @@
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import classNames from 'classnames';
 import memoize from 'memoizee';
 import * as remote from '@electron/remote';
@@ -53,6 +52,7 @@ import { getIsApplicationInstanceLogoInDock } from '../application-settings/sele
 import { logger } from '../api/logger';
 import { changeSelectedApp } from '../applications/duck';
 import { OnApplicationInstalled } from './OnApplicationInstalled';
+import { updateUI } from '../ui/actionReducer';
 
 const styles = () => ({
   bottomSection: {

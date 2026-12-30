@@ -1,13 +1,12 @@
 import { SagaIterator } from 'redux-saga';
 import { all, call, put } from 'redux-saga/effects';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 
 import { takeEveryWitness } from '../../utils/sagas';
 import {
   OPEN_APPLICATION_PREFERENCES,
   OpenApplicationPreferencesAction,
 } from './duck';
+import { updateUI } from '../../ui/actionReducer';
 
 function* openApplicationPreferences(
   { manifestURL }: OpenApplicationPreferencesAction

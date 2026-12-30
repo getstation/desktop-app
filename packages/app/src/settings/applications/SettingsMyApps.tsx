@@ -5,13 +5,12 @@ import injectSheet from '../../ui/injectSheet';
 import { connect } from 'react-redux';
 import { bindActionCreators } from 'redux';
 import { delay } from 'redux-saga/effects';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 
 import { orderedManifestsUrls } from '../../applications/selectors';
 import { getUISettingsManifestURL } from '../../ui/selectors';
 import { StationState } from '../../types';
 import App from './App';
+import { updateUI } from '../../ui/actionReducer';
 
 interface Classes {
   container: string,

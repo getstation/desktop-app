@@ -13,9 +13,7 @@ const { mutateWebpackConfig } = require('./webpack.config.common');
 // Packages that we want to be bundled
 const externalsWhitelist = [
   'slack', // forces "browser" target
-  /*'redux-ui',
-  'redux-ui/transpiled/action-reducer',
-  '@getstation/theme',
+  /*'@getstation/theme',
   '@storybook/react',
   '@storybook/ui',
   'react-apollo',

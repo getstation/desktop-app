@@ -1,8 +1,6 @@
 import * as Immutable from 'immutable';
 import { SagaIterator } from 'redux-saga';
 import { all, call, put, select } from 'redux-saga/effects';
-// @ts-ignore : no declaration file
-import { UPDATE_UI_STATE, updateUI } from 'redux-ui/transpiled/action-reducer';
 import {
   SET_VISIBILITY as BANG_SET_VISIBILITY,
   setVisibility as bangSetVisibility,
@@ -27,6 +25,7 @@ import {
   TOGGLE_VISIBILITY as UI_TOGGLE_VISIBILITY,
   ToggleVisibility as UiToggleVisibility,
 } from './duck';
+import { UPDATE_UI_STATE, updateUI } from './actionReducer';
 
 // TODO search
 
@@ -94,7 +93,7 @@ function* sagaToggleVisibility(action: UiToggleVisibility): SagaIterator {
   const { key } = action;
   const isVisible: boolean = yield select((state: StationState) => state.getIn(['ui', ...key] as any, false));
 
-  yield put(updateUI(...key, !isVisible));
+  yield put(updateUI(key[0], key[1], !isVisible));
 }
 
 function* onBoardingState() {

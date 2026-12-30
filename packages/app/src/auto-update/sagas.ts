@@ -1,7 +1,5 @@
 import log from 'electron-log';
 import { all, call, fork, put, select } from 'redux-saga/effects';
-// @ts-ignore - no typing for redux-ui
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import { READY } from '../app/duck';
 import services from '../services/servicesManager';
 import { dispatchUrlSaga } from '../urlrouter/sagas';
@@ -20,6 +18,7 @@ import {
 import { isDownloadingUpdate, isUpdateAvailable } from './selectors';
 import ms = require('ms');
 import { BrowserXAppWorker } from '../app-worker';
+import { updateUI } from '../ui/actionReducer';
 
 const POLL_UPDATE_INTERVAL = ms('30mins');
 

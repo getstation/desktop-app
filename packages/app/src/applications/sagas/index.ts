@@ -1,7 +1,5 @@
 import { SagaIterator } from 'redux-saga';
 import { all, call, fork, getContext, put, select } from 'redux-saga/effects';
-// @ts-ignore: no declaration file
-import { updateUI } from 'redux-ui/transpiled/action-reducer';
 import * as shortid from 'shortid';
 import { BrowserXAppWorker } from '../../app-worker';
 import { changeAppFocusState } from '../../app/duck';
@@ -59,6 +57,7 @@ import { getNewPageURL } from './helpers';
 import { installApplication, watchLifecyleActions, InstallApplicationReturn } from './lifecycle';
 import { goToStartUrlAfterSetConfigData, updateApplicationIconAfterSetConfigData } from './configData';
 import { ApplicationImmutable } from '../types';
+import { updateUI } from '../../ui/actionReducer';
 
 function* interceptZoomActions({ applicationId }: ZoomActions) {
   const application = yield select(getApplicationById, applicationId);

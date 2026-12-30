@@ -1,7 +1,5 @@
 // @ts-ignore: no declaration file
 import { combineReducers } from 'redux-immutable';
-// @ts-ignore: no declaration file
-import reduxUI from 'redux-ui/transpiled/action-reducer';
 import app from '../app/duck';
 import applicationSettings from '../application-settings/duck';
 import applications from '../applications/duck';
@@ -36,6 +34,7 @@ import userActivities from '../user-activities/duck';
 import userIdentities from '../user-identities/duck';
 import windows from '../windows/duck';
 import { combineAll } from './api';
+import reduxUI from '../ui/actionReducer';
 
 const rootReducer = combineReducers({
   app,

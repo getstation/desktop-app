@@ -74,8 +74,6 @@
     "@types/storybook__addon-knobs": "^3.3.1",
     "@types/storybook__addon-notes": "^3.3.2",
     "@types/storybook__react": "^3.0.8",
-    "babel-core": "^6.26.3",
-    "babel-runtime": "^6.26.0",
     "change-case": "^4.1.0",
     "cross-env": "^6.0.3",
     "glob": "^7.1.6",
